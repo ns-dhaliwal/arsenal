@@ -1,6 +1,62 @@
 {
-  "lastUpdated": "2026-12-05T00:31:12.058560+00:00",
+  "lastUpdated": "2026-12-05T08:42:23.042310+00:00",
   "articles": [
+    {
+      "source": "guardian",
+      "title": "De Zerbi is forging steel and style to offer Spurs hope before Arsenal test",
+      "link": "https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league",
+      "summary": "Italian manager knows what it is like to watch Tottenham win the derby but champions have fearsome recent recordRoberto De Zerbi knows how it feels when the Tottenham Hotspur Stadium is rocking and the team put Arsenal to the sword in the north London derby. The manager was in attendance when it last happened – as a fan.It was May 2022 and the Italian was in charge at Shakhtar Donetsk, although th",
+      "published": "2026-12-05T08:00:21+00:00",
+      "image": "https://i.guim.co.uk/img/media/c258f97f5092335f8009683dc99f3108ad0b0eb9/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d100cc70a8f8d4f7c6572ba9b4c1a44a"
+    },
+    {
+      "source": "sky",
+      "title": "Azim lines up world title fight after dominant win",
+      "link": "https://www.skysports.com/boxing/news/12040/13620162/adam-azim-lines-up-world-title-fight-after-dominant-win-over-gabriel-gollaz-valenzuela-at-copper-box-arena",
+      "summary": "Adam Azim has lined up a world title fight after flooring Gabriel Gollaz Valenzuela in a dominant victory.",
+      "published": "2026-12-05T08:00:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-adam-azim-boxing_7424735.jpg?20261205074026"
+    },
+    {
+      "source": "sky",
+      "title": "McIlroy falls further behind leader at Australian Open",
+      "link": "https://www.skysports.com/golf/news/12040/13620156/rory-mcilroy-shoots-round-of-69-at-australian-open-but-falls-further-behind-leader-joaquin-niemann",
+      "summary": "Former LIV Golf standout Joaquin Niemann increased his Australian Open lead on Saturday with a five-under 66, while Rory McIlroy shot 69 and fell further behind on the leaderboard.",
+      "published": "2026-12-05T07:40:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-rory-mcilroy-golf_7424727.jpg?20261205073218"
+    },
+    {
+      "source": "sky",
+      "title": "'The Worlds is where he comes alive' - Littler will handle pressure cooker of Ally Pally",
+      "link": "https://www.skysports.com/darts/news/12040/13618804/luke-littler-no-one-handles-stress-better-than-world-no-1-says-wayne-mardle-with-the-nuke-chasing-a-third-consecutive-title",
+      "summary": "No major title since July, but Wayne Mardle and Mark Webster are backing world No 1 Luke Littler to handle the pressure and \"come alive\" at the World Darts Championship.",
+      "published": "2026-12-05T07:00:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-luke-littler-darts_7421758.jpg?20261201201245"
+    },
+    {
+      "source": "sky",
+      "title": "Sixmilebridge headlines the Welsh Grand National Trial",
+      "link": "https://www.skysports.com/racing/news/12040/13619908/today-on-sky-sports-racing-chepstow-and-newcastle",
+      "summary": "We have a busy day&#8217;s racing on Saturday with action from Chepstow and Newcastle, live on Sky Sports Racing...",
+      "published": "2026-12-05T07:00:00+00:00",
+      "image": "https://e1.365dm.com/26/01/1920x1080/skysports-sixmilebridge-sandown_7151306.jpg?20260131161913"
+    },
+    {
+      "source": "sky",
+      "title": "Goalkeepers Union! How Donnarumma uses his Man City mates to defy doubters",
+      "link": "https://www.skysports.com/football/news/12040/13620079/man-city-goalkeepers-interview-gianluigi-donnarumma-geronimo-rulli-and-marcus-bettinelli-discuss-how-they-drive-each-other-on",
+      "summary": "At every club, there is The Goalkeepers Union - a group of solidarity amongst the players tasked with keeping the ball out the net. Even at a club like Manchester City, where competition for places is fierce, the goalkeepers share a close-knit bond.",
+      "published": "2026-12-05T07:00:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-man-city_7424527.jpg?20261204194911"
+    },
+    {
+      "source": "sky",
+      "title": "Nelson: McKenna should have bullied opponent till it was unbearable",
+      "link": "https://www.skysports.com/boxing/news/12040/13620110/aaron-mckenna-should-have-bullied-title-challenger-jevgenijs-aleksejevs-till-it-was-unbearable-says-johnny-nelson",
+      "summary": "Aaron McKenna defended the IBF middleweight title when he shut out Jevgenijs Aleksejevs on Friday in Riyadh.",
+      "published": "2026-12-05T07:00:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-aaron-mckenna-jevgenijs-aleksejevs_7424610.jpg?20261204213343"
+    },
     {
       "source": "sky",
       "title": "Papers: Real Madrid amused by Man Utd pursuit of highly-touted starlet",
@@ -19,7 +75,7 @@
     },
     {
       "source": "sky",
-      "title": "Andrews: How fearless Brentford are disrupting the elite",
+      "title": "Andrews: Secrets of why the elite fear Brentford",
       "link": "https://www.skysports.com/football/news/12040/13619894/keith-andrews-exclusive-interview-how-fearless-brentford-are-disrupting-the-premier-leagues-elite",
       "summary": "Keith Andrews cracks a smile when told that Brentford, riding high in sixth in the Premier League after thrashing Manchester United and holding champions Arsenal in their last two games, would actually be top had they held on to their leads this season.",
       "published": "2026-12-04T19:29:00+00:00",
@@ -59,14 +115,6 @@
     },
     {
       "source": "sky",
-      "title": "De Zerbi: I was at Spurs' last win over Arsenal - and I want to repeat it",
-      "link": "https://www.skysports.com/football/news/12040/13620012/tottenham-vs-arsenal-roberto-de-zerbi-aiming-to-earn-spurs-first-win-over-north-london-rivals-in-four-years",
-      "summary": "It has been over four years since Tottenham last beat Arsenal.",
-      "published": "2026-12-04T17:00:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-roberto-de-zerbi_7424337.jpg?20261204154535"
-    },
-    {
-      "source": "sky",
       "title": "Williams' points haul spurs Bristol to scintillating win over rivals Bath",
       "link": "https://www.skysports.com/rugby-union/news/12040/13620019/bristol-38-26-bath-james-williams-stars-as-bears-leapfrog-west-country-rivals-in-gallagher-prem",
       "summary": "Bristol beat Bath 38-26 to leapfrog their West Country rivals and move third in the Gallagher PREM with a memorable derby display of attacking rugby.",
@@ -77,7 +125,7 @@
       "source": "sky",
       "title": "DeChambeau endures frustrating round as Rose climbs Nedbank leaderboard",
       "link": "https://www.skysports.com/golf/news/12040/13619902/bryson-dechambeau-suffers-frustrating-second-round-finish-as-justin-rose-surges-up-nedbank-golf-challenge-leaderboard",
-      "summary": "Bryson DeChambeau endured a frustrating finish to his second round on his DP World Tour return at the Nedbank Golf Challenge, finding the water at the ninth to slip back to level par and leave himself seven shots off the lead.",
+      "summary": "Bryson DeChambeau endured a frustrating finish to his second round on his DP World Tour return at the Nedbank Golf Challenge, finding the water at the ninth to slip back to level par and leave himself eight shots off the lead.",
       "published": "2026-12-04T16:31:00+00:00",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-nedbank-golf-challenge_7424351.jpg?20261204155620"
     },
@@ -88,22 +136,6 @@
       "summary": "Tiger Woods showed signs of improvement in the second round of the Hero World Challenge but remains at the bottom of the leaderboard after carding a three-over-par 75 on Friday.",
       "published": "2026-12-04T16:30:00+00:00",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tiger-woods_7424528.jpg?20261204195035"
-    },
-    {
-      "source": "sky",
-      "title": "Martin bites Sirenko during spicy heavyweight defeat in Riyadh",
-      "link": "https://www.skysports.com/boxing/news/12040/13619963/charles-martin-bites-vladyslav-sirenko-during-defeat-in-heavyweight-clash-at-zuffa-boxing-14-in-riyadh",
-      "summary": "Former heavyweight champion Charles Martin bit Vladyslav Sirenko during his points defeat on the Zuffa Boxing 14 bill in Saudi Arabia.",
-      "published": "2026-12-04T16:10:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-charles-martin-zuffa-boxing_7424348.jpg?20261204155332"
-    },
-    {
-      "source": "sky",
-      "title": "OUCH! Former AJ opponent avoids disqualification for BITING!",
-      "link": "https://www.skysports.com/watch/video/13620001/ouch-former-aj-opponent-avoids-disqualification-for-biting",
-      "summary": "Charles Martin who once lost his world title to Anthony Joshua, managed to avoid disqualification for a blatant bite on Vladyslav Sirenko.",
-      "published": "2026-12-04T16:01:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-boxing-charles-martin_7424358.jpg?20261204161230"
     },
     {
       "source": "bbc",
@@ -128,38 +160,6 @@
       "summary": "Arsenal manager Mikel Arteta responded after being questioned by a journalist about his side recording four successive draws.",
       "published": "2026-12-04T15:41:59+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4677/live/838f4ad0-eff8-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "source": "sky",
-      "title": "Vasseur will not 'copy and paste' Hamilton's Ferrari suggestions into action",
-      "link": "https://www.skysports.com/f1/news/12040/13619833/lewis-hamilton-ferrari-boss-fred-vasseur-says-he-will-not-copy-and-paste-seven-time-world-champions-suggestions-for-team-into-action",
-      "summary": "Ferrari boss Frederic Vasseur says he will not \"copy and paste\" Lewis Hamilton's suggestions for the running of the team into action.",
-      "published": "2026-12-04T15:30:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-fred-vasseur-lewis_7424316.jpg?20261204152024"
-    },
-    {
-      "source": "sky",
-      "title": "No Drama This End for jubilant Nicholls at Sandown",
-      "link": "https://www.skysports.com/racing/news/12040/13619983/sandown-no-drama-this-end-stars-in-esher-for-jubilant-paul-nicholls",
-      "summary": "No Drama This End bounced back from his Aintree disappointment with a flawless round of jumping to land Grade Two honours in the Betfair Esher Novices&#8217; Chase at Sandown.",
-      "published": "2026-12-04T15:05:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-no-drama-this-end_7424350.jpg?20261204155357"
-    },
-    {
-      "source": "sky",
-      "title": "Everton latest: No fresh injury concerns as Tarkowski serves final game of ban",
-      "link": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "summary": "",
-      "published": "2026-12-04T14:56:00+00:00",
-      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259"
-    },
-    {
-      "source": "sky",
-      "title": "Brentford latest: Thiago  in 'really good place' to return for Man City visit",
-      "link": "https://www.skysports.com/football/live-blog/12040/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "summary": "",
-      "published": "2026-12-04T14:49:00+00:00",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-brentford-club-blog_7326692.jpg?20260820165049"
     },
     {
       "source": "sky",
@@ -216,6 +216,14 @@
       "summary": "Arsenal fan MK was left frustrated with his club's attack after a fourth consecutive draw in all competitions",
       "published": "2026-12-03T07:46:12+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b466/live/7cc79330-eeed-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "source": "sky",
+      "title": "Cricket scorecards: Women's Big Bash Final, England A Women and more",
+      "link": "https://www.skysports.com/cricket/scores-fixtures",
+      "summary": "All today's cricket scorecards from around the world, including Test matches, one-day internationals and T20 internationals.",
+      "published": "2026-12-03T06:00:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-ash-gardner-sydney-sixers_7423585.jpg?20261203172437"
     },
     {
       "source": "bbc",
@@ -504,14 +512,6 @@
       "summary": "Arsenal midfielder capped by England 19 times whose life after football suffered a drink-fuelled declineThe footballer Peter Storey, who has died aged 81, was a tough-tackling midfielder for Arsenal when they won the double of the First Division championship and the FA Cup in 1971.Arsenal were only the fourth team to achieve the double at that point (it has since been won another nine times), and ",
       "published": "2026-11-25T17:40:02+00:00",
       "image": "https://i.guim.co.uk/img/media/7d1560c4060ba280f563b805421b66bc6049dc5c/124_0_1796_1437/master/1796.jpg?width=140&quality=85&auto=format&fit=max&s=73e12dbc3410ab83553dfc78b7e6e6fb"
-    },
-    {
-      "source": "guardian",
-      "title": "Arsenal 1-1 Borussia Dortmund: Champions League – as it happened",
-      "link": "https://www.theguardian.com/football/live/2026/nov/24/arsenal-v-borussia-dortmund-champions-league-live",
-      "summary": "The Bundesliga leaders held the Premier League champions in an open game at the Emirates2 min: Tzolis goes racing down the left. A low cross intended for Gyökeres is sliced clear by Schlotterbeck. But Arsenal come again, Madueke crossing from the right and Tzolis skying a shot over the bar. Some good early front-foot stuff from Arsenal.Dortmund get the ball rolling. A fine atmosphere at the Emirat",
-      "published": "2026-11-24T22:27:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/660f23d2aaa195000c50877ec19411656cc8b351/637_288_2744_2194/master/2744.jpg?width=140&quality=85&auto=format&fit=max&s=7a3749e742a5cbf60481c40c1f4ae885"
     }
   ]
 }
