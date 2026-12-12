@@ -1,85 +1,189 @@
 {
-  "lastUpdated": "2026-12-11T11:20:40.754015+00:00",
+  "lastUpdated": "2026-12-12T04:58:13.594637+00:00",
   "articles": [
     {
       "source": "sky",
-      "title": "Bournemouth latest: Rose calls for ‘top performance’ at Arsenal",
-      "link": "https://www.skysports.com/football/live-blog/12040/13279286/bournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "title": "Highlights: Heavyweight humbling as Joshua and Fury finally settle rivalry",
+      "link": "https://www.skysports.com/watch/video/13622880/highlights-anthony-joshua-humbles-the-gypsy-king-aj-outwits-tyson-fury-in-tactical-battle",
+      "summary": "Anthony Joshua produced a vintage display of boxing skills to outwit and outpoint Tyson Fury in the heavyweight super fight at the Principality Stadium. Fury vs. Joshua is now available to watch globally, only on Netflix.",
+      "published": "2026-12-12T03:50:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-tyson-fury-anthony_7430967.jpg?20261212035615"
+    },
+    {
+      "source": "sky",
+      "title": "Joshua asks for forgiveness and vows to see daughter after defeating Fury",
+      "link": "https://www.skysports.com/boxing/news/12040/13622848/anthony-joshua-asks-for-forgiveness-for-not-attending-daughters-birth-before-his-victory-over-tyson-fury-in-cardiff",
+      "summary": "Anthony Joshua asked for forgiveness for not attending the birth of his daughter in the aftermath of his world title triumph over Tyson Fury.",
+      "published": "2026-12-12T03:45:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-anthony-joshua-tyson-fury_7430960.jpg?20261212032305"
+    },
+    {
+      "source": "sky",
+      "title": "Haye: Fury suffered 'humiliation' in defeat to Joshua",
+      "link": "https://www.skysports.com/boxing/news/12040/13622879/fury-vs-joshua-former-world-heavyweight-champion-david-haye-says-tyson-fury-was-subjected-to-a-humiliation-by-anthony-joshua",
+      "summary": "David Haye says that Anthony Joshua subjected Tyson Fury to a \"humiliation\" as the London-born boxer defeated his arch-rival to become a three-time heavyweight world champion.",
+      "published": "2026-12-12T03:35:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-tyson-fury-cardiff_7430964.jpg?20261212033222"
+    },
+    {
+      "source": "sky",
+      "title": "Highlights: Bakole DEMOLISHES Wilder with HUGE KO!",
+      "link": "https://www.skysports.com/watch/video/13622878/highlights-martin-bakole-demolishes-deontay-wilder-with-huge-ko",
+      "summary": "Martin Bakole proved he was too big and too powerful for Deontay Wilder as he knocked out the 'Bronze Bomber' in a brutal third round. Fury vs. Joshua is now available to watch globally, only on Netflix.",
+      "published": "2026-12-12T01:48:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-wilder-deontay-martin_7430968.jpg?20261212040133"
+    },
+    {
+      "source": "sky",
+      "title": "Joshua upsets Fury but heavyweight mega-fight fails to ignite",
+      "link": "https://www.skysports.com/boxing/news/12040/13622824/anthony-joshua-beats-tyson-fury-to-become-three-time-world-champion-but-heavyweight-mega-fight-fails-to-ignite",
+      "summary": "Anthony Joshua defeated his arch-rival Tyson Fury to become a three-time heavyweight world champion.",
+      "published": "2026-12-12T01:00:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tyson-fury-anthony-joshua_7430952.jpg?20261212021106"
+    },
+    {
+      "source": "sky",
+      "title": "Bakole dismantles Wilder inside three rounds on Fury vs Joshua bill",
+      "link": "https://www.skysports.com/boxing/news/12040/13622811/fury-vs-joshua-undercard-martin-bakole-dismantles-former-champion-deontay-wilder-inside-three-rounds-in-cardiff",
+      "summary": "Martin Bakole dismantled Deontay Wilder, finishing the former WBC heavyweight world champion inside three rounds at the Principality Stadium in Cardiff.",
+      "published": "2026-12-12T01:00:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-martin-bakole-deontay-wilder_7430938.jpg?20261212011828"
+    },
+    {
+      "source": "sky",
+      "title": "Highlights: Cordina outpoints Lara after BOTH fighters are floored!",
+      "link": "https://www.skysports.com/watch/video/13622876/highlights-joe-cordina-outpoints-mauricio-lara-after-both-fighters-are-floored",
+      "summary": "Joe Cordina and Mauricio Lara both exchanged knockdowns before the 'Welsh Wizard' triumphed on points in Cardiff. Fury vs. Joshua is now available to watch globally, only on Netflix.",
+      "published": "2026-12-12T00:09:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-joe-cordina-mauricio_7430969.jpg?20261212040610"
+    },
+    {
+      "source": "sky",
+      "title": "Fitzpatrick and Woad make fast start at PGA Tour's mixed team event",
+      "link": "https://www.skysports.com/golf/news/12040/13622872/grant-thornton-invitational-lottie-woad-alex-fitzpatrick-impress-on-debut-at-pga-tour-lpga-tour-mixed-team-event",
+      "summary": "Alex Fitzpatrick made a strong start in his bid to complete a sweep of team events after partnering Lottie Woad to an impressive opening round at the Grant Thornton Invitational.",
+      "published": "2026-12-11T23:54:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-lottie-woad-alex-fitzpatrick_7430931.jpg?20261211235606"
+    },
+    {
+      "source": "sky",
+      "title": "Littler explains equipment U-turn to reverse TV title slump at Worlds",
+      "link": "https://www.skysports.com/darts/news/12040/13622870/luke-littler-explains-darts-change-to-gen1s-at-world-championship-to-reverse-recent-slump-in-form",
+      "summary": "Luke Littler has revealed he has changed his darts to avert his recent slump in form after he cruised through to the second round of the World Darts Championship.",
+      "published": "2026-12-11T23:40:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-luke-littler-darts_7430925.jpg?20261211233144"
+    },
+    {
+      "source": "sky",
+      "title": "Papers: Arsenal hold further talks over Brazilian teenager",
+      "link": "https://www.skysports.com/football/news/12040/13622873/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk",
+      "summary": "The top stories and transfer rumours from Saturday's newspapers...",
+      "published": "2026-12-11T23:40:00+00:00",
+      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
+    },
+    {
+      "source": "sky",
+      "title": "'Not sure how he gets games!' - Parkinson criticises ref after Wrexham denied pen",
+      "link": "https://www.skysports.com/football/news/12040/13622866/wrexham-phil-parkinson-criticises-referee-gavin-ward-after-penalty-appeal-controversially-turned-down-in-defeat-to-bolton",
+      "summary": "Wrexham manager Phil Parkinson criticised referee Gavin Ward in his post-match interview after his side were denied a penalty during their 1-0 defeat to Bolton.",
+      "published": "2026-12-11T23:00:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-phil-parkinson-wrexham_7430919.jpg?20261211225903"
+    },
+    {
+      "source": "sky",
+      "title": "'Relaxed' Littler takes plaudits after statement start to title defence",
+      "link": "https://www.skysports.com/darts/live-blog/12040/13622273/world-darts-championship-live-scores-updates-highlights-as-luke-littler-headlines-opening-night-at-alexandra-palace",
       "summary": "",
-      "published": "2026-12-11T10:10:00+00:00",
-      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-bournemouth-club_7326690.jpg?20260820165020"
+      "published": "2026-12-11T23:00:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-luke-littler-world-darts_7430891.jpg?20261211220548"
     },
     {
       "source": "sky",
-      "title": "Robertson's Man City education helping him excel in new role at Cardiff",
-      "link": "https://www.skysports.com/football/news/12040/13622320/alex-robertson-exclusive-cardiff-city-midfielder-on-flourishing-in-his-new-role-under-brian-barry-murphy",
-      "summary": "Alex Robertson casually reels off the names of Rodri, Kevin De Bruyne and Ilkay Gundogan as though it is completely normal to count the three elite midfielders as former team-mates.",
-      "published": "2026-12-11T10:00:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-efl-championship_7427128.jpg?20261207143346"
+      "title": "Northampton run in six tries to sink Stade Francais in Paris",
+      "link": "https://www.skysports.com/rugby-union/news/12040/13622816/northampton-run-in-six-tries-to-sink-stade-francais-in-paris-and-move-top-of-pool-four-in-champions-cup",
+      "summary": "Northampton ran in six tries to sink Stade Francais 38-31 in Paris and move top of pool four in the Champions Cup with their second straight win.",
+      "published": "2026-12-11T22:57:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-northampton-saints_7430914.jpg?20261211224716"
     },
     {
       "source": "sky",
-      "title": "Fury vs AJ big fight predictions",
-      "link": "https://www.skysports.com/boxing/news/12040/13622641/tyson-fury-vs-anthony-joshua-big-fight-predictions-who-will-win-all-british-heavyweight-mega-fight-in-cardiff",
-      "summary": "Champions, fighters and boxing experts break down Tyson Fury vs Anthony Joshua and give Sky Sports their predictions ahead of the all-British heavyweight mega-fight on Friday.",
-      "published": "2026-12-11T10:00:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-anthony-joshua-tyson-fury_7426614.jpg?20261206210104"
+      "title": "Littler cruises past Kist to advance into second round",
+      "link": "https://www.skysports.com/watch/video/13622856/luke-littler-vs-christian-kist-world-darts-championship-highlights",
+      "summary": "Highlights of the World Darts Championship first-round match between Luke Littler and Christian Kist.",
+      "published": "2026-12-11T22:01:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-littler-kist_7430887.jpg?20261211220454"
     },
     {
       "source": "sky",
-      "title": "McPake's late winner as Hearts edge out Borac in Conference League",
-      "link": "https://www.skysports.com/football/hearts-vs-borac/report/577964",
-      "summary": "Josh McPake scored a dramatic stoppage-time winner as Hearts eked out a 1-0 win over Bosnian champions Borac to keep their hopes of Conference League progress alive.",
-      "published": "2026-12-11T09:48:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-josh-mcpake-hearts_7430317.jpg?20261211093147"
+      "title": "Iling-Junior fires Bolton past Wrexham - and to fourth straight win",
+      "link": "https://www.skysports.com/football/bolton-wanderers-vs-wrexham/report/560739",
+      "summary": "Bolton secured a fourth straight Championship win for the first time since March 2013 as they beat Wrexham 1-0 on Friday night.",
+      "published": "2026-12-11T22:00:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-samuel-iling-junior_7430878.jpg?20261211215636"
     },
     {
       "source": "sky",
-      "title": "Arsenal stepping up Nusa interest ahead of January",
-      "link": "https://www.skysports.com/football/news/12040/13622626/arsenal-transfer-news-antonio-nusa-interest-intensifying-ahead-of-january-transfer-window",
-      "summary": "Arsenal are believed to be stepping up their interest in RB Leipzig winger Antonio Nusa ahead of the January transfer window.",
-      "published": "2026-12-11T09:00:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-antonio-nusa-rb-leipzig_7430308.jpg?20261211085312"
+      "title": "Littler opens Worlds defence with dominant win over Kist",
+      "link": "https://www.skysports.com/darts/news/12040/13622805/world-darts-championship-2027-luke-littler-opens-title-defence-with-dominant-win-over-christian-kist",
+      "summary": "Luke Littler was at his dominant best as the two-time reigning champion opened the Paddy Power World Darts Championship with a 3-0 victory over Christian Kist at Alexandra Palace.",
+      "published": "2026-12-11T21:53:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-luke-littler-world-darts-championship_7430877.jpg?20261211215046"
     },
     {
       "source": "sky",
-      "title": "How close are London City to challenging the WSL elite?",
-      "link": "https://www.skysports.com/football/news/12040/13621320/how-close-are-london-city-lionesses-to-challenging-womens-super-league-elite-clubs-chelsea-manchester-city-and-arsenal",
-      "summary": "London City Lionesses are a team on the rise. After losing their first seven Women's Super League games against big-four opposition, they have taken five points from their last four. Their next such test arrives at Chelsea this Saturday.",
-      "published": "2026-12-11T09:00:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-london-city-lionesses_7429962.jpg?20261210182930"
+      "title": "Team Romero & Koivun take the lead in day one",
+      "link": "https://www.skysports.com/watch/video/13622842/grant-thornton-invitational-day-one-highlights",
+      "summary": "Highlights from day one of the Grant Thornton Invitational held at Tiburon Gold Course in Naples, Florida.",
+      "published": "2026-12-11T21:31:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-golf-pga_7430857.jpg?20261211213449"
     },
     {
       "source": "sky",
-      "title": "Calm, balance & line-breaking passing: What Nyoni brings to Liverpool's midfield",
-      "link": "https://www.skysports.com/football/news/12040/13621935/trey-nyoni-how-liverpool-midfielder-has-become-integral-to-andoni-iraolas-side",
-      "summary": "Curtis Jones' departure from Anfield last summer left Liverpool looking short of options in midfield - but Trey Nyoni's emergence this season has extinguished any such concerns, while also giving head coach Andoni Iraola a selection dilemma.",
-      "published": "2026-12-11T08:00:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-liverpool_7428862.jpg?20261209145831"
+      "title": "'Can I get a three-time!' Joshua reacts to world title win over Fury",
+      "link": "https://www.skysports.com/boxing/live-blog/12040/13622766/tyson-fury-vs-anthony-joshua-live-heavyweight-mega-fight-updates-results-video-and-highlights-from-principality-stadium",
+      "summary": "",
+      "published": "2026-12-11T18:35:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-anthony-joshua-cardiff_7430962.jpg?20261212033042"
     },
     {
       "source": "sky",
-      "title": "World Darts Championship: Friday's fixtures and day-by-day schedule",
-      "link": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
-      "summary": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace on Sky Sports Darts.",
-      "published": "2026-12-11T07:00:00+00:00",
-      "image": "https://e1.365dm.com/26/09/1920x1080/skysports-world-grand-prix-darts_7360994.jpg?20260925112437"
+      "title": "Bolton 1-0 Wrexham highlights",
+      "link": "https://www.skysports.com/football/bolton-wanderers-vs-wrexham/live/560739",
+      "summary": "",
+      "published": "2026-12-11T18:30:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-wrexham-danny-imray_7430805.jpg?20261211204602"
     },
     {
       "source": "sky",
-      "title": "Littler to win a third successive world title? Who will be the surprise package?",
-      "link": "https://www.skysports.com/darts/news/12040/13621117/world-darts-championship-2027-pundits-predict-whether-luke-littler-can-capture-a-third-straight-title-at-alexandra-palace",
-      "summary": "Ahead of the PDC World Darts Championship, we asked the Sky Sports Darts pundits for their predictions as Luke Littler targets a hat-trick at Alexandra Palace...",
-      "published": "2026-12-11T07:00:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-darts-pdc-darts-pdc-world-championship_7427111.jpg?20261207140410"
+      "title": "England learn Women's World Cup opponents as Rep of Ireland grouped with USA",
+      "link": "https://www.skysports.com/football/news/12040/13622718/womens-world-cup-2027-draw-england-to-face-denmark-colombia-and-morocco-as-republic-of-ireland-face-usa-sweden-and-philippines",
+      "summary": "England have been drawn in Group B with Denmark, Colombia and Morocco for the 2027 Women's World Cup in Brazil.",
+      "published": "2026-12-11T18:00:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-womens-world-cup_7430927.jpg?20261211234204"
     },
     {
-      "source": "sky",
-      "title": "Joshua: I need to humble Fury",
-      "link": "https://www.skysports.com/boxing/news/12040/13622568/anthony-joshua-and-tyson-fury-fight-to-settle-a-decade-long-grudge-and-win-three-time-heavyweight-championship-glory",
-      "summary": "Anthony Joshua wants to recapture who he used to be. He needs to.",
-      "published": "2026-12-11T07:00:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tyson-fury-anthony-joshua_7430196.jpg?20261211002501"
+      "source": "guardian",
+      "title": "Premier League news: standards are ‘monster we created’, says Arteta; display at Chelsea was ‘red flag’, says Iraola",
+      "link": "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers",
+      "summary": "Arsenal’s manager demands more from faltering side, while Liverpool head coach did not like what he saw from team Continue reading...",
+      "published": "2026-12-11T17:13:38+00:00",
+      "image": "https://i.guim.co.uk/img/media/8908333ac0a8a289b31c17c275ea712cd0d81b79/86_0_4420_3536/master/4420.jpg?width=140&quality=85&auto=format&fit=max&s=348a8ec6d433fc9f3f852a416a28014c"
+    },
+    {
+      "source": "bbc",
+      "title": "'That's the monster that we have created' - Arteta on Arsenal standards",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cw4gnynnzl5vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Arsenal head coach Mikel Arteta says that questions around his side's form are down to the 'monster that they have created' in reference to their standards.",
+      "published": "2026-12-11T16:04:21+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06f0/live/15822190-f573-11f1-a177-cdd300155b36.jpg"
+    },
+    {
+      "source": "bbc",
+      "title": "Premier League sides are falling short in the Champions League",
+      "link": "https://www.bbc.co.uk/sport/videos/ck8dv2z1ng4qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Premier League sides were winless in the Champions League for the first time since 2014",
+      "published": "2026-12-11T12:02:09+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b8d7/live/763543a0-f55a-11f1-a11e-7d1d67700488.jpg"
     },
     {
       "source": "guardian",
@@ -88,46 +192,6 @@
       "summary": "Andoni Iraola is searching for Liverpool’s spark, Newcastle are at a crossroads and Sunderland want revenge on ForestIn previous years Fulham could rely on Harry Wilson to take down Brentford. But Wilson left last summer and Álvaro Arbeloa is counting on different attackers this season. It is a work-in-progress and, despite playing well in many games, Fulham are not winning or scoring enough. They",
       "published": "2026-12-11T00:01:41+00:00",
       "image": "https://i.guim.co.uk/img/media/0d2071fa217ec48f4bf81024f445720a38e78433/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=3875c4697387b420fcf13adbf56880db"
-    },
-    {
-      "source": "sky",
-      "title": "Brighton latest: 'Everyone thought Monaco game was over,' says Hurzeler",
-      "link": "https://www.skysports.com/football/live-blog/12040/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "summary": "",
-      "published": "2026-12-10T23:45:00+00:00",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg?20260820165121"
-    },
-    {
-      "source": "sky",
-      "title": "Olise expected to miss Bayern’s Hoffenheim clash with foot issue",
-      "link": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-      "summary": "",
-      "published": "2026-12-10T23:00:00+00:00",
-      "image": "https://e0.365dm.com/26/10/1920x1080/skysports-bundesliga-milchael-olise_7393072.jpg?20261031175509"
-    },
-    {
-      "source": "sky",
-      "title": "Taylor prevails in Rivals Reunited victory over Van Barneveld",
-      "link": "https://www.skysports.com/darts/news/12040/13622548/world-darts-championship-phil-taylor-beats-raymond-van-barneveld-to-rivals-reunited-title-as-curtain-raised-on-2027-tournament",
-      "summary": "Phil Taylor captained a team of professionals and celebrities to a 5-1 victory over old adversary Raymond van Barneveld in Rivals Reunited at a revamped Alexandra Palace.",
-      "published": "2026-12-10T22:05:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-taylor-darts_7430142.jpg?20261210221344"
-    },
-    {
-      "source": "sky",
-      "title": "PUMPED UP Fury tries to antagonise AJ at final face-off!",
-      "link": "https://www.skysports.com/watch/video/13622471/pumped-up-tyson-fury-tries-to-antagonise-aj-at-final-face-off",
-      "summary": "Tyson Fury was in full fight mode at the weigh-in and tried to intimidate Anthony Joshua at the final head-to-head.",
-      "published": "2026-12-10T18:18:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-tyson-fury-anthony_7429960.jpg?20261210182819"
-    },
-    {
-      "source": "sky",
-      "title": "Everton latest: Norgaard undergoes surgery",
-      "link": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "summary": "",
-      "published": "2026-12-10T17:35:00+00:00",
-      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259"
     },
     {
       "source": "guardian",
@@ -210,14 +274,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09e2/live/b6e66e20-f428-11f1-8195-9b194497d3ab.jpg"
     },
     {
-      "source": "sky",
-      "title": "Papers: Arsenal drop Vini Jr move",
-      "link": "https://www.skysports.com/football/news/12040/13622558/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk",
-      "summary": "The top stories and transfer rumours from Friday&#8217;s newspapers...",
-      "published": "2026-12-09T23:22:00+00:00",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
-    },
-    {
       "source": "bbc",
       "title": "How 'ruthless' Real Madrid were able to beat Arsenal",
       "link": "https://www.bbc.co.uk/sport/football/videos/cm930x0q31wyo?at_medium=RSS&at_campaign=rss",
@@ -250,30 +306,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1632/live/4031ac40-f40f-11f1-a11e-7d1d67700488.jpg"
     },
     {
-      "source": "sky",
-      "title": "Sunderland latest: Sadiki injury adds to Le Bris' woes",
-      "link": "https://www.skysports.com/football/live-blog/12040/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "summary": "",
-      "published": "2026-12-09T19:50:00+00:00",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-sunderland-club-blog_7326707.jpg?20260820165538"
-    },
-    {
-      "source": "sky",
-      "title": "Palace latest: Frank positive Eagles are moving in right direction",
-      "link": "https://www.skysports.com/football/live-blog/12040/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "summary": "",
-      "published": "2026-12-09T14:30:00+00:00",
-      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-crystal-palace_7408400.jpg?20261117090402"
-    },
-    {
-      "source": "sky",
-      "title": "How tactical change could help Palmer shine on Man City return",
-      "link": "https://www.skysports.com/football/news/12040/13621845/chelseas-cole-palmer-is-benefitting-from-a-tactical-change-which-could-help-him-star-on-return-to-man-city",
-      "summary": "There are plenty of storylines ahead of Chelsea's trip to Manchester City, live on Saturday Night Football on Sky Sports.",
-      "published": "2026-12-09T10:24:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-palmer-chelsea-rogers_7428682.jpg?20261209115459"
-    },
-    {
       "source": "bbc",
       "title": "Arsenal equaliser v Man City among VAR errors - panel",
       "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
@@ -288,14 +320,6 @@
       "summary": "‘I joke with Bernardo … he can give me his medal’Madrid manager rails at ‘corruption’ favouring BarcelonaJosé Mourinho believes the ­Premier League ought to consider ­retrospectively awarding the 2017-18 title to his Manchester United team, who finished second to ­Manchester City, as he reflected on the scandal that has cast a lengthy shadow over the English game.The Real Madrid manager, who is pr",
       "published": "2026-12-08T20:56:34+00:00",
       "image": "https://i.guim.co.uk/img/media/04196ffad34f4450771bbac4da552e760c777b74/153_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=9dbbf65865581067966cafd9e79f8ce4"
-    },
-    {
-      "source": "sky",
-      "title": "McLaren's bid to overturn penalty that cost team $10m being heard today",
-      "link": "https://www.skysports.com/f1/news/12040/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp",
-      "summary": "McLaren have submitted a right of review to challenge Lando Norris' time penalty in the season-ending Abu Dhabi Grand Prix that cost them third place in this year's Constructors' Championship to Red Bull.",
-      "published": "2026-12-08T20:11:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-lando-norris-mclaren_7428541.jpg?20261209092829"
     },
     {
       "source": "bbc",
@@ -458,28 +482,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e656/live/c8d6f840-efd5-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-      "source": "bbc",
-      "title": "'I don't see a world where Tottenham win the derby'",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cky86yep5wjdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Needless to say, Arsenal fan MK and Tottenham fan Kish Patel don't agree on the outcome of this weekend's North London derby",
-      "published": "2026-12-04T11:49:30+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c92/live/a0495190-efd8-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
       "source": "guardian",
       "title": "Premier League: 10 things to look out for this weekend",
       "link": "https://www.theguardian.com/football/2026/dec/04/premier-league-10-things-to-look-out-for-this-weekend",
       "summary": "Alonso should unleash Estêvão, Bamford reveals ‘toxic’ Leeds lockout and will Everton’s wide men create a goal?Xabi Alonso was saved by a player who has struggled to earn his trust this season. It has not been easy for Estêvão Willian since Alonso arrived at Stamford Bridge, the 19-year-old has often watched from the bench, but he is pushing for a start against Liverpool after coming on in the sec",
       "published": "2026-12-04T00:01:29+00:00",
       "image": "https://i.guim.co.uk/img/media/2d654162e17f793e94d8487d71be00aa011a623a/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=1404af8f4f2456f9fbd94afe4edfafdd"
-    },
-    {
-      "source": "bbc",
-      "title": "Pro Ref admits VAR error over Gyokeres handball",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
-      "summary": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday.",
-      "published": "2026-12-03T11:08:51+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c317/live/35c6ade0-ed6c-11f1-ae3c-8f16736f1535.jpg"
     },
     {
       "source": "guardian",
@@ -504,14 +512,6 @@
       "summary": "City manager points to ‘something strange’ at ArsenalHe urges Cherki to ‘work properly’ after dropping himEnzo Maresca has called on Pro Ref to apologise to Manchester City for the sake of “the entire world” after the club alleged the officials made five mistakes in the draw at Arsenal on Sunday.City, who host Leeds on Wednesday, believe they should have had an injury-time penalty for a Viktor Gyö",
       "published": "2026-12-01T10:52:56+00:00",
       "image": "https://i.guim.co.uk/img/media/b184d4f17a6faf626b476f17043cc7571bc2b9d2/450_0_4423_3539/master/4423.jpg?width=140&quality=85&auto=format&fit=max&s=7ede041ccd6ac95446125daf61306fe7"
-    },
-    {
-      "source": "guardian",
-      "title": "David Squires on … the drama getting out of hand in Arsenal’s grudge draw with City",
-      "link": "https://www.theguardian.com/football/picture/2026/dec/01/david-squires-on-drama-arsenal-manchester-city-handball-controversy",
-      "summary": "Our cartoonist on VAR fun and games at the Emirates, Manchester United’s latest 4-0 thrashing, and moreBuy a copy of a cartoon in our Print ShopDavid’s book, Chaos in the Box: buy it now Continue reading...",
-      "published": "2026-12-01T10:48:40+00:00",
-      "image": "https://i.guim.co.uk/img/media/ecf8fcc81bb5ed3652f447efa3d96b11e9b8d544/78_36_916_732/master/916.jpg?width=140&quality=85&auto=format&fit=max&s=bf8d2d56fcef08cb4d97d70ad8406caa"
     }
   ]
 }
