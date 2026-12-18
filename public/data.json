@@ -1,117 +1,165 @@
 {
-  "lastUpdated": "2026-12-18T07:39:37.944926+00:00",
+  "lastUpdated": "2026-12-18T14:37:40.641238+00:00",
   "articles": [
     {
       "source": "sky",
-      "title": "England look to build on strong opening to Test series vs South Africa LIVE!",
+      "title": "Everton latest: Hackney faces late fitness test before Forest trip",
+      "link": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "summary": "",
+      "published": "2026-12-18T14:25:00+00:00",
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259"
+    },
+    {
+      "source": "sky",
+      "title": "Ferrari axe long-time senior figure days after Vasseur exit",
+      "link": "https://www.skysports.com/f1/live-blog/12040/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+      "summary": "",
+      "published": "2026-12-18T14:00:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-matteo-togninalli_7436429.jpg?20261218110241"
+    },
+    {
+      "source": "sky",
+      "title": "Arsenal latest: Arteta confirms Odegaard contract talks",
+      "link": "https://www.skysports.com/football/live-blog/12040/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "summary": "",
+      "published": "2026-12-18T13:55:00+00:00",
+      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
+    },
+    {
+      "source": "sky",
+      "title": "South Africa deny blocking Jansen from playing in Pakistan Super League",
+      "link": "https://www.skysports.com/cricket/news/12040/13625306/marco-jansen-cricket-south-africa-deny-blocking-star-all-rounder-from-playing-in-pakistan-super-league-after-indian-premier-league-retirement",
+      "summary": "Cricket South Africa (CSA) has denied \"unfounded and factually incorrect allegations\" claiming that star all-rounder Marco Jansen requested approval to play in the Pakistan Super League (PSL).",
+      "published": "2026-12-18T13:20:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-asa-tribe-marco-jansen_7435472.jpg?20261218132018"
+    },
+    {
+      "source": "sky",
+      "title": "Arsenal, Chelsea and Man City discover WCL knockout opponents",
+      "link": "https://www.skysports.com/football/news/12040/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents",
+      "summary": "Arsenal will play PSG and Manchester City will face Benfica in the Women's Champions League knockout play-offs - with Andree Jeglertz's side potentially meeting Barcelona in the quarter-finals.",
+      "published": "2026-12-18T12:35:00+00:00",
+      "image": "https://e2.365dm.com/26/09/1920x1080/skysports-uefa-womens-champions_7340660.jpg?20260904101312"
+    },
+    {
+      "source": "sky",
+      "title": "'The Man Utd of the NFL?' How Dallas prepared Durde for Super Bowl success",
+      "link": "https://www.skysports.com/nfl/news/12040/13625211/the-manchester-united-of-the-nfl-aden-durde-tells-gareth-southgate-how-dallas-cowboys-prepared-him-for-super-bowl-success-with-seattle-seahawks",
+      "summary": "There are few fish bowls in world sport burdened with quite as much unyielding pressure, attention or expectation than that of the Dallas Cowboys. It can make or break careers. In the case of Aden Durde, it would shape Super Bowl glory.",
+      "published": "2026-12-18T12:30:00+00:00",
+      "image": "https://e0.365dm.com/26/02/1920x1080/skysports-aden-durde-seahawks_7159941.jpg?20260322144630"
+    },
+    {
+      "source": "sky",
+      "title": "Tottenham latest: Spurs have right to match future Lankshear offers",
+      "link": "https://www.skysports.com/football/live-blog/12040/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "summary": "",
+      "published": "2026-12-18T12:20:00+00:00",
+      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557"
+    },
+    {
+      "source": "sky",
+      "title": "Palace latest: Frank - Mateta '100 per cent' stays for season, can go in summer",
+      "link": "https://www.skysports.com/football/live-blog/12040/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "summary": "",
+      "published": "2026-12-18T12:00:00+00:00",
+      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-crystal-palace_7408400.jpg?20261117090402"
+    },
+    {
+      "source": "sky",
+      "title": "World Darts Championship LIVE! Joyce in action after Dolan beaten in marathon",
+      "link": "https://www.skysports.com/darts/live-blog/12040/13623767/world-darts-championship-peter-wright-henry-coates-fallon-sherrock-michael-van-gerwen-all-in-first-round-action-at-alexandra-palace",
+      "summary": "",
+      "published": "2026-12-18T12:00:00+00:00",
+      "image": "https://e2.365dm.com/26/10/1920x1080/skysports-ryan-joyce-world-grand-prix-darts_7365961.jpg?20261001182542"
+    },
+    {
+      "source": "sky",
+      "title": "How are Iraola and De Zerbi's Liverpool and Spurs projects progressing?",
+      "link": "https://www.skysports.com/football/news/12040/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
+      "summary": "Liverpool face Spurs, live on Sky Sports at Anfield on Saturday, in a meeting between two sides in transition.",
+      "published": "2026-12-18T11:47:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-liverpool-spurs_7436453.jpg?20261218112837"
+    },
+    {
+      "source": "sky",
+      "title": "Poch: Man Utd still more attractive than 90 per cent of clubs",
+      "link": "https://www.skysports.com/football/news/12040/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
+      "summary": "Mauricio Pochettino believes Manchester United are still more attractive to transfer targets than \"90 per cent of clubs\" - even when fighting relegation.",
+      "published": "2026-12-18T11:30:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-mauricio-pochettino_7428168.jpg?20261208194741"
+    },
+    {
+      "source": "bbc",
+      "title": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cj3vggg6rwd0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Arsenal fan MK and Man Utd fan Beth Tucker give their thoughts ahead of their clubs' Premier League showdown on Sunday at the Emirates",
+      "published": "2026-12-18T10:58:14+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f66a/live/c609b5b0-fad1-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "source": "sky",
+      "title": "Maresca: Appeal process will not impact players wanting to join in January",
+      "link": "https://www.skysports.com/football/news/12040/13625253/man-city-transfer-news-enzo-maresca-says-appeal-over-premier-league-charges-will-not-impact-players-wanting-to-join-in-january-window",
+      "summary": "Enzo Maresca says the appeal process relating to Manchester City's Premier League charges will not impact players wanting to join in January.",
+      "published": "2026-12-18T10:50:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-enzo-maresca-man-city_7436415.jpg?20261218105046"
+    },
+    {
+      "source": "sky",
+      "title": "Weekend Winners: Kate, Sam and Declan have their say on the Long Walk Hurdle",
+      "link": "https://www.skysports.com/racing/news/12040/13625261/long-walk-hurdle-tips-kate-sam-and-dec-take-each-other-on-in-the-ascot-grade-one",
+      "summary": "The panel of Kate Tracey, Sam Boswell and Declan Rix paid special attention to Ascot&#8217;s Saturday feature, the Howden Long Walk Hurdle.",
+      "published": "2026-12-18T10:30:00+00:00",
+      "image": "https://e1.365dm.com/26/09/1920x1080/skysports-weekend-winners-racing_7347813.png?20260911103256"
+    },
+    {
+      "source": "sky",
+      "title": "Mahomes says Chiefs 'can't be stopped' as he shrugs off injury",
+      "link": "https://www.skysports.com/nfl/news/12040/13625217/patrick-mahomes-not-concerned-by-injury-and-believes-kansas-city-chiefs-have-shown-they-cannot-be-stopped-when-at-their-best",
+      "summary": "Patrick Mahomes and his Kansas City Chiefs may not be the same picture of inevitability that fuelled their Super Bowl dynasty, but at their best they still believe they cannot be denied.",
+      "published": "2026-12-18T09:50:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-patrick-mahomes-chiefs_7432452.jpg?20261213205547"
+    },
+    {
+      "source": "sky",
+      "title": "All you need to know ahead of HUGE Scot Prem double-header live on Sky!",
+      "link": "https://www.skysports.com/football/news/12040/13624780/scottish-premiership-celtic-go-to-aberdeen-and-rangers-host-hearts-live-on-sky-could-there-be-a-change-at-the-top",
+      "summary": "Who will be the Scottish Premiership Christmas number one?",
+      "published": "2026-12-18T09:00:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7435310.jpg?20261217101928"
+    },
+    {
+      "source": "sky",
+      "title": "Head steadies frustrated Australia after New Zealand reach 384",
+      "link": "https://www.skysports.com/cricket/news/12040/13625193/travis-head-steadies-australia-at-108-2-after-new-zealand-reach-384-behind-late-jacob-duffy-and-nathan-smith-stand-in-second-test",
+      "summary": "Travis Head guided Australia to 108-2 at stumps Friday with an unbeaten 65 to cut New Zealand's first-innings lead to 276 runs on another momentum-shifting day in the second Test.",
+      "published": "2026-12-18T09:00:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-travis-head-australia_7436333.jpg?20261218090152"
+    },
+    {
+      "source": "sky",
+      "title": "'Everything you want to see' - Is Bills vs Bears a Super Bowl preview?",
+      "link": "https://www.skysports.com/watch/video/13625222/inside-the-huddle-is-bills-vs-bears-a-super-bowl-preview",
+      "summary": "The Inside The Huddle podcast preview the game between the Chicago Bears and the Buffalo Bills in Week 15 of the NFL.",
+      "published": "2026-12-18T08:52:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-bears-bills_7436334.jpg?20261218090252"
+    },
+    {
+      "source": "sky",
+      "title": "England lose Gay cheaply but lead over South Africa nears 250 LIVE!",
       "link": "https://www.skysports.com/cricket/live-blog/12040/13625198/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-from-day-two-at-wanderers-in-johannesburg",
       "summary": "",
       "published": "2026-12-18T07:30:00+00:00",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-joe-root-england-test-cricket_7319872.jpg?20260812171036"
-    },
-    {
-      "source": "sky",
-      "title": "49ers @ Chargers - NFL highlights",
-      "link": "https://www.skysports.com/watch/video/13625180/san-francisco-49ers-los-angeles-chargers-week-15-nfl-highlights",
-      "summary": "Highlights of the San Francisco 49ers against the Los Angeles Chargers from Week 15 of the NFL season.",
-      "published": "2026-12-18T06:06:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-49ers-chargers_7436244.jpg?20261218061225"
-    },
-    {
-      "source": "sky",
-      "title": "Fitzpatrick over Scheffler?! Have your say on golf's 2026 highlights",
-      "link": "https://www.skysports.com/golf/news/12040/13625002/golfs-2026-awards-have-you-say-as-ryan-fox-joins-sky-sports-golf-podcast-team-to-debate-biggest-moments-of-the-year",
-      "summary": "Golf has seen historic displays, comeback victories and some memorable storylines over the past 12 months, but what have the been the best moments of the year?",
-      "published": "2026-12-18T06:00:00+00:00",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-golf-scottie-scheffler_7418464.jpg?20261128115816"
-    },
-    {
-      "source": "sky",
-      "title": "Mardle: Price will be 'livid' after shock defeat to Smith",
-      "link": "https://www.skysports.com/darts/news/12040/13625039/gerwyn-price-will-be-livid-after-shock-defeat-to-raymond-smith-at-the-world-darts-championship",
-      "summary": "Sky Sports Darts' Wayne Mardle says Gerwyn Price will be \"livid\" after his shock defeat to Raymond Smith in the first round of the World Championship.",
-      "published": "2026-12-18T06:00:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-darts-gerwyn-price_7436198.jpg?20261217224756"
-    },
-    {
-      "source": "sky",
-      "title": "Purdy lifts rampant 49ers to win over Chargers",
-      "link": "https://www.skysports.com/nfl/news/12040/13625181/nfl-brock-purdy-leads-san-francisco-49ers-past-los-angeles-chargers-to-close-in-on-steve-youngs-touchdown-record",
-      "summary": "Brock Purdy threw for three touchdowns to lift his tally to a career-high 32 on the season as the San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
-      "published": "2026-12-18T06:00:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-brock-purdy-49ers_7436254.jpg?20261218062306"
-    },
-    {
-      "source": "sky",
-      "title": "December 18th - Open door eighteen of the Sky Sports Advent Calendar",
-      "link": "https://www.skysports.com/watch/video/13624814/ssn-advent-calendar-day-18-digi",
-      "summary": "It's December 18th, what's behind the eighteenth door of the Sky Sports Advent Calendar?",
-      "published": "2026-12-18T05:00:00+00:00",
-      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-sky-sports-advent_7420573.jpg?20261130141114"
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-emilio-gay-england_7436570.jpg?20261218143012"
     },
     {
       "source": "guardian",
       "title": "Premier League: 10 things to look out for this weekend",
       "link": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
-      "summary": "Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for VillaIt might be instructive to hear the views of Newcastle’s away fans on the proposal to leave St James’ Park. Brentford left Griffin Park in 2020 and have rarely looked back, even if fans may hark back to the old place, with its pubs on all four corners. Although these clubs have a diff",
+      "summary": "Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for VillaIt might be instructive to hear the views of away fans on Newcastle’s proposal to leave St James’ Park. Brentford left Griffin Park in 2020 and have rarely looked back, even if fans may hark back to the old place, with its pubs on all four corners. Although these clubs have a differen",
       "published": "2026-12-18T00:01:51+00:00",
       "image": "https://i.guim.co.uk/img/media/8e40a1c998c8d2a23ca9091384adc1a31a9b7fd5/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=6b0a40735adf5ddcbf5b8b006e9de99e"
-    },
-    {
-      "source": "sky",
-      "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
-      "link": "https://www.skysports.com/football/news/12040/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
-      "summary": "The top stories and transfer rumours from Friday's newspapers...",
-      "published": "2026-12-17T23:52:00+00:00",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
-    },
-    {
-      "source": "sky",
-      "title": "Price suffers SHOCK defeat to unseeded Smith!",
-      "link": "https://www.skysports.com/watch/video/13625150/gerwyn-price-vs-raymond-smith-world-darts-championship-highlights",
-      "summary": "Highlights of the first-round match between Gerwyn Price and Raymond Smith in the World Darts Championship.",
-      "published": "2026-12-17T22:31:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/price-gerwyn-price-smith_7436189.jpg?20261217224009"
-    },
-    {
-      "source": "sky",
-      "title": "Hearts win at Pafos to progress to Conference League play-offs",
-      "link": "https://www.skysports.com/football/pafos-vs-hearts/report/577988",
-      "summary": "A dominant Hearts side qualified for the Conference League play-offs with a 2-0 victory over Pafos in Cyprus.",
-      "published": "2026-12-17T22:30:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-hearts-heart_7436177.jpg?20261217223447"
-    },
-    {
-      "source": "sky",
-      "title": "Price stunned by Smith in huge first-round shock at Worlds",
-      "link": "https://www.skysports.com/darts/news/12040/13624996/world-darts-championship-gerwyn-price-stunned-by-raymond-smith-in-first-round-as-stephen-bunting-defeats-motomu-sakai",
-      "summary": "Gerwyn Price was stunned by Raymond Smith in a shock 3-2 defeat for the Welshman in the first-round of the World Darts Championship.",
-      "published": "2026-12-17T22:25:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-darts-gerwyn-price_7436197.jpg?20261217224540"
-    },
-    {
-      "source": "sky",
-      "title": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
-      "link": "https://www.skysports.com/football/news/12040/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
-      "summary": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
-      "published": "2026-12-17T22:21:00+00:00",
-      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-carabao-cup-trophy_7311954.jpg?20260801184714"
-    },
-    {
-      "source": "sky",
-      "title": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
-      "link": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049",
-      "summary": "Thierno Barry scored twice as Everton cruised to a 4-0 win at Fleetwood Town to set up a Carabao Cup semi-final tie with holders Manchester City.",
-      "published": "2026-12-17T21:55:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-thierno-barry-everton_7436069.jpg?20261217211405"
-    },
-    {
-      "source": "sky",
-      "title": "Brighton into Conference League last 16 after draw at Panathinaikos",
-      "link": "https://www.skysports.com/football/panathinaikos-vs-brighton-and-hove-albion/report/577989",
-      "summary": "Brighton made it to the Conference League last 16 after a 1-1 draw at Panathinaikos.",
-      "published": "2026-12-17T21:30:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-brighton-fc_7436047.jpg?20261217205531"
     },
     {
       "source": "guardian",
@@ -120,14 +168,6 @@
       "summary": "Mikel Arteta would like to add another attackerLeipzig ‘will keep Antonio beyond winter window’Arsenal face a significant obstacle in their pursuit of the RB Leipzig winger Antonio Nusa, with the German club making it clear the Norway international will not leave during the January transfer window.Mikel Arteta would like to add another attacker to his squad as the club attempt to win back-to-back ",
       "published": "2026-12-17T20:14:44+00:00",
       "image": "https://i.guim.co.uk/img/media/36bde65c5e90e491349120791f73a7135b7e5a3a/1813_710_2443_1956/master/2443.jpg?width=140&quality=85&auto=format&fit=max&s=504c298efd224a7327e9cc7069d2138b"
-    },
-    {
-      "source": "sky",
-      "title": "Ince charged with assaulting police officer and motoring offences",
-      "link": "https://www.skysports.com/football/news/12040/13625052/paul-ince-former-england-midfielder-charged-with-assaulting-police-officer-and-motoring-offences",
-      "summary": "Former footballer Paul Ince has been charged with assaulting a police officer and motoring offences.",
-      "published": "2026-12-17T20:08:00+00:00",
-      "image": "https://e2.365dm.com/23/03/1920x1080/skysports-paul-ince-reading_6074181.jpg?20230301134759"
     },
     {
       "source": "guardian",
@@ -139,35 +179,11 @@
     },
     {
       "source": "sky",
-      "title": "Morocco fail with latest attempt to be crowned AFCON champions",
-      "link": "https://www.skysports.com/football/live-blog/12040/12507208/football-latest-news-gossip",
-      "summary": "",
-      "published": "2026-12-17T18:58:00+00:00",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-sadio-mane_7415365.jpg?20261125124514"
-    },
-    {
-      "source": "sky",
-      "title": "Smith not taking Price win for granted: 'I've made sacrifices for this'",
-      "link": "https://www.skysports.com/darts/live-blog/12040/13623762/world-darts-championship-dirk-van-duijvenbode-stephen-bunting-gerwyn-price-and-ricky-evans-all-in-first-round-action-at-alexandra-palace",
-      "summary": "",
-      "published": "2026-12-17T18:35:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-raymond-smith-darts_7436216.jpg?20261217231826"
-    },
-    {
-      "source": "sky",
-      "title": "Fury's manager believes he'll fight on and eyes AJ rematch",
-      "link": "https://www.skysports.com/boxing/news/12040/13624997/tyson-furys-manager-believes-british-heavyweight-boxer-will-fight-on-and-could-rematch-anthony-joshua-at-wembley-in-summer-2027",
-      "summary": "Tyson Fury&#8217;s manager Spencer Brown believes the British heavyweight will fight on and that a rematch with Anthony Joshua could be possible at Wembley next summer.",
-      "published": "2026-12-17T18:20:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-tyson-fury-boxing_7435829.jpg?20261217165629"
-    },
-    {
-      "source": "sky",
-      "title": "Tribe 'loved every minute' of Test debut - and wants photo of first-ball bruise",
-      "link": "https://www.skysports.com/cricket/news/12040/13624985/asa-tribe-england-22-year-old-test-debutant-loved-every-minute-of-half-century-against-south-africa",
-      "summary": "Surprise England debutant Asa Tribe said he \"loved every minute\" of his Test bow against South Africa in Johannesburg as the visitors' new era under head coach Stephen Fleming had a mixed start.",
-      "published": "2026-12-17T16:33:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-asa-tribe-england_7435822.jpg?20261217165102"
+      "title": "'That is just incredible!' - The 10 best Scottish Premiership goals in 2026",
+      "link": "https://www.skysports.com/watch/video/13624857/spfl-the-10-best-goals-in-2026",
+      "summary": "As 2026 comes to an end, we take a look at the 10 best goals from the Scottish Premiership this year.",
+      "published": "2026-12-17T12:23:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-football-spfl_7435476.jpg?20261217123150"
     },
     {
       "source": "bbc",
@@ -176,22 +192,6 @@
       "summary": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
       "published": "2026-12-17T08:43:19+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c38/live/05f41060-f935-11f1-a6e4-e9bb739c70df.jpg"
-    },
-    {
-      "source": "sky",
-      "title": "Brighton latest: Hurzeler delighted as they ‘finish the job’ in Conference League",
-      "link": "https://www.skysports.com/football/live-blog/12040/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "summary": "",
-      "published": "2026-12-16T22:00:00+00:00",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg?20260820165121"
-    },
-    {
-      "source": "sky",
-      "title": "World Darts Championship schedule: Wright, Sherrock, MVG headline Friday",
-      "link": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
-      "summary": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace on Sky Sports Darts.",
-      "published": "2026-12-16T16:20:00+00:00",
-      "image": "https://e0.365dm.com/26/10/1920x1080/skysports-fallon-sherrock-darts_7373563.jpg?20261011120930"
     },
     {
       "source": "guardian",
@@ -208,14 +208,6 @@
       "summary": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
       "published": "2026-12-16T15:00:09+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg"
-    },
-    {
-      "source": "bbc",
-      "title": "Fleetwood hero Haughey loves taking the last penalty",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cr5y1ne8z26jo?at_medium=RSS&at_campaign=rss",
-      "summary": "Fleetwood Town defender Conor Haughey tells BBC Sport why he relished taking the final penalty in their EFL Cup win over Arsenal, despite it being his first professional shootout.",
-      "published": "2026-12-16T13:41:57+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82cf/live/43b14990-f953-11f1-a11e-7d1d67700488.jpg"
     },
     {
       "source": "bbc",
@@ -512,6 +504,14 @@
       "summary": "The manager is muddying the waters with his team’s numbers down in all of the main attacking metricsIt is a curious feeling to listen to Mikel Arteta’s analysis of Arsenal games at the moment; something to make you question what your eyes have seen. It was certainly the case after Sunday’s 1-1 draw at Tottenham when Gabriel Magalhães’s 74th-minute headed equaliser from a Declan Rice free-kick was ",
       "published": "2026-12-07T13:29:45+00:00",
       "image": "https://i.guim.co.uk/img/media/38c534e4cfd65d659b2b87d5eb12df837a3558ca/0_39_2299_1838/master/2299.jpg?width=140&quality=85&auto=format&fit=max&s=9c21ce3eb7772f64687a1ec528815d96"
+    },
+    {
+      "source": "sky",
+      "title": "Play Super 6 this weekend to win £250,000!",
+      "link": "https://www.skysports.com/football/live-blog/12040/13401137/huge-jackpots-to-win-with-super-6-how-to-play-tips-analysis-and-latest-winner-stories",
+      "summary": "",
+      "published": "2026-12-01T13:00:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-super-6-neville_7436469.jpg?20261218120716"
     }
   ]
 }
