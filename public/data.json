@@ -1,6 +1,126 @@
 {
-  "lastUpdated": "2026-12-26T08:22:23.660921+00:00",
+  "lastUpdated": "2026-12-26T15:28:17.712723+00:00",
   "articles": [
+    {
+      "source": "sky",
+      "title": "Lulamba strikes King George gold at Kempton",
+      "link": "https://www.skysports.com/racing/news/12040/13627475/kempton-lulamba-clinches-king-george-vi-chase-gold-for-nicky-henderson-and-nico-de-boinville",
+      "summary": "Lulamba turned the Ladbrokes King George VI Chase at Kempton Park into a Boxing Day procession with a spectacular victory.",
+      "published": "2026-12-26T15:10:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-lulamba-racing_7441783.jpg?20261226150715"
+    },
+    {
+      "source": "sky",
+      "title": "Late Burnley error gifts Bolton victory on Boxing Day",
+      "link": "https://www.skysports.com/football/bolton-wanderers-vs-burnley/report/560763",
+      "summary": "Ryan Hardie scored a 79th-minute winner as Steven Schumacher celebrated his 100th game in charge of Bolton with three points from a 2-1 Sky Bet Championship derby success over Burnley.",
+      "published": "2026-12-26T14:30:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-bolton-burnley_7441710.jpg?20261226135053"
+    },
+    {
+      "source": "sky",
+      "title": "Brereton Diaz heads Sheff Utd past Boro",
+      "link": "https://www.skysports.com/football/sheffield-united-vs-middlesbrough/report/560770",
+      "summary": "Middlesbrough saw their four-match unbeaten run come to an end as they were beaten 1-0 by Sheffield United.",
+      "published": "2026-12-26T14:30:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-sheffield-united_7441670.jpg?20261226125831"
+    },
+    {
+      "source": "sky",
+      "title": "'We are working on it' - Pochettino gives Man Utd January transfer plans update",
+      "link": "https://www.skysports.com/watch/video/13627503/mauricio-pochettino-gives-manchester-united-january-transfer-plans-update-we-are-working-on-it",
+      "summary": "Ahead of Manchester United's Premier League clash against Nottingham Forest, Mauricio Pochettino gives an update on the club's plans for the January transfer window.",
+      "published": "2026-12-26T14:18:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-man-utd-mauricio-pochettino_7441765.jpg?20261226143953"
+    },
+    {
+      "source": "sky",
+      "title": "English spinner Chohan taken to hospital after on-field collision in Big Bash",
+      "link": "https://www.skysports.com/cricket/news/12040/13627498/jafer-chohan-english-spinner-taken-to-hospital-after-collision-with-sydney-sixers-team-mate-in-big-bash-league",
+      "summary": "English spin bowler Jafer Chohan was taken to hospital after colliding with a team-mate during Sydney Sixers' match against Brisbane Heat in the Big Bash League.",
+      "published": "2026-12-26T13:50:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-jafer-chohan-big-bash-league_7441701.jpg?20261226134742"
+    },
+    {
+      "source": "sky",
+      "title": "Celtic vs Motherwell LIVE!",
+      "link": "https://www.skysports.com/football/celtic-vs-motherwell/live/558447",
+      "summary": "",
+      "published": "2026-12-26T13:45:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7441790.jpg?20261226151335"
+    },
+    {
+      "source": "sky",
+      "title": "Pickford denies Sunderland an early opener LIVE!",
+      "link": "https://www.skysports.com/football/everton-vs-sunderland/live/559607",
+      "summary": "",
+      "published": "2026-12-26T13:29:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-everton_7441796.jpg?20261226152412"
+    },
+    {
+      "source": "sky",
+      "title": "Maddison gives Spurs early lead vs Bournemouth LIVE!",
+      "link": "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/live/559613",
+      "summary": "",
+      "published": "2026-12-26T13:28:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-spurs_7441792.jpg?20261226151837"
+    },
+    {
+      "source": "sky",
+      "title": "'Sorry Daddy!' - Jake Paul suffers ultimate boxing karma in KO loss",
+      "link": "https://www.skysports.com/watch/video/13627493/jake-paul-suffers-ultimate-boxing-karma-in-ko-loss-to-cedric-doumbe-sorry-daddy",
+      "summary": "Cedric Doumbe made Jake Paul keep to his word following the KO defeat on Christmas Eve.",
+      "published": "2026-12-26T13:03:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-jake-paul-cedric-doumbe_7441682.jpg?20261226131431"
+    },
+    {
+      "source": "sky",
+      "title": "Hinshelwood gives Brighton early lead at Fulham LIVE!",
+      "link": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/live/559608",
+      "summary": "",
+      "published": "2026-12-26T12:51:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-fuylham_7441788.jpg?20261226151033"
+    },
+    {
+      "source": "sky",
+      "title": "Ipswich start life without O'Neil vs Brentford LIVE!",
+      "link": "https://www.skysports.com/football/ipswich-town-vs-brentford/live/559610",
+      "summary": "",
+      "published": "2026-12-26T12:50:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-ipswich_7441794.jpg?20261226152111"
+    },
+    {
+      "source": "sky",
+      "title": "Castellanos heads West Ham in front against Norwich LIVE!",
+      "link": "https://www.skysports.com/football/west-ham-united-vs-norwich-city/live/560772",
+      "summary": "",
+      "published": "2026-12-26T11:10:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-efl-championship_7441791.jpg?20261226151552"
+    },
+    {
+      "source": "sky",
+      "title": "Doumbe: KSI face-off shows Paul really underestimated me",
+      "link": "https://www.skysports.com/boxing/news/12040/13627463/jake-pauls-face-off-with-ksi-shows-he-really-underestimated-me-says-cedric-doumbe-after-huge-knockout-victory",
+      "summary": "French kickboxing star Cedric Doumbe handed Jake Paul a heavy knockout loss when they boxed in Dubai on Christmas Eve.",
+      "published": "2026-12-26T09:50:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-jake-paul-cedric-doumbe_7441542.jpg?20261226092903"
+    },
+    {
+      "source": "sky",
+      "title": "Australia reach 81-3 as rain affects third Test against New Zealand",
+      "link": "https://www.skysports.com/cricket/news/12040/13627453/kyle-jamieson-takes-100th-test-wicket-for-new-zealand-as-australia-reach-81-3-as-rain-affects-first-day-of-third-test",
+      "summary": "Kyle Jamieson led New Zealand's dominant pace attack as Australia edged cautiously to 81-3 on the first day of the Boxing Day Test at the Melbourne Cricket Ground on Saturday.",
+      "published": "2026-12-26T08:27:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-kyle-jamieson-new-zealand_7441514.jpg?20261226091727"
+    },
+    {
+      "source": "sky",
+      "title": "History! LeBron and Bronny James become first father-son duo to face each other in NBA",
+      "link": "https://www.skysports.com/watch/video/13627451/philadelphia-76ers-los-angeles-lakers-nba-highlights",
+      "summary": "Highlights from the NBA game between the Philadelphia 76ers and Los Angeles Lakers, where LeBron James came up against his son Bronny James, creating NBA history.",
+      "published": "2026-12-26T08:18:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-lakers-76ers-lebron-james_7441518.jpg?20261226083613"
+    },
     {
       "source": "sky",
       "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
@@ -8,14 +128,6 @@
       "summary": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club.",
       "published": "2026-12-26T08:00:00+00:00",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-xabi-alonso-frank-lampard_7440774.jpg?20261223221138"
-    },
-    {
-      "source": "sky",
-      "title": "Scorecard: South Africa vs England, second Test, Centurion",
-      "link": "https://www.skysports.com/cricket/south-africa-v-england/scorecard/c5870f6d-0468-5b42-8745-591a863c4a54",
-      "summary": "Latest score from the second Test match between South Africa and England at SuperSport Park in Centurion. Watch live on Sky Sports Cricket.",
-      "published": "2026-12-26T07:50:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-joe-root-engand-test-cricket_7438021.jpg?20261224123453"
     },
     {
       "source": "sky",
@@ -27,59 +139,11 @@
     },
     {
       "source": "sky",
-      "title": "Robinson strikes in first over as England bowl vs South Africa LIVE!",
+      "title": "Duckett, Gay at the crease after England bowl South Africa out for 247 LIVE!",
       "link": "https://www.skysports.com/cricket/live-blog/12040/13627435/south-africa-vs-england-second-test-day-one-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
       "summary": "",
       "published": "2026-12-26T07:15:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-ollie-robinson_7440525.jpg?20261223125847"
-    },
-    {
-      "source": "sky",
-      "title": "Self: I like getting compared to Littler",
-      "link": "https://www.skysports.com/darts/news/12040/13627376/archie-self-says-i-like-getting-compared-to-luke-littler-ahead-of-third-round-tie-against-andrew-gilding-at-world-darts-championship",
-      "summary": "Teenager Archie Self has admitted he likes getting compared to Luke Littler as he looks to continue his remarkable run at the World Darts Championship.",
-      "published": "2026-12-26T07:00:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-darts-archie-self_7441297.jpg?20261225114153"
-    },
-    {
-      "source": "sky",
-      "title": "Are Littler and Greaves heading for a quarter-final showdown at Ally Pally?",
-      "link": "https://www.skysports.com/darts/news/12040/13627181/world-darts-championship-luke-littler-and-beau-greaves-are-a-couple-of-wins-away-from-a-quarter-final-showdown-at-alexandra-palace",
-      "summary": "Luke Littler and Beau Greaves return to the Alexandra Palace stage on Sunday evening with the pair just a couple of wins away from a blockbuster quarter-final showdown.",
-      "published": "2026-12-26T07:00:00+00:00",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-darts-grand-slam-of-darts_7402173.jpg?20261109133829"
-    },
-    {
-      "source": "sky",
-      "title": "'Put that in the highlights reel!' - The BIGGEST hits from the 2026 Super League season!",
-      "link": "https://www.skysports.com/watch/video/13613546/super-league-the-biggest-hits-from-the-2026-season",
-      "summary": "Check out the biggest hits from this year's Super League season.",
-      "published": "2026-12-26T06:00:00+00:00",
-      "image": "https://e2.365dm.com/26/11/1920x1080/skysports-rugbyleague-superleague_7409499.jpg?20261118114413"
-    },
-    {
-      "source": "sky",
-      "title": "Allen heroics help Bills end Broncos record on Christmas Day",
-      "link": "https://www.skysports.com/nfl/news/12040/13627425/nfl-buffalo-bills-end-denver-broncos-record-to-take-control-of-no-1-seed-after-josh-allens-late-touchdown-pass-to-dj-moore",
-      "summary": "Josh Allen threw a 46-yard touchdown pass to DJ Moore with 1:10 remaining to send the Buffalo Bills to a 24-20 Christmas Day victory over the Broncos and end Denver's NFL record run of 18 consecutive wins in one-score games.",
-      "published": "2026-12-26T01:14:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-josh-allen-buffalo-bills_7441459.jpg?20261226011724"
-    },
-    {
-      "source": "sky",
-      "title": "Bears beat Packers to clinch NFL playoff spot on Christmas Day",
-      "link": "https://www.skysports.com/nfl/news/12040/13627423/nfl-chicago-bears-beat-green-bay-packers-on-christmas-day-to-clinch-playoff-spot-after-dandre-swift-double",
-      "summary": "D'Andre Swift rushed for two touchdowns in the second half as Chicago held off Jordan Love and the Green Bay Packers for a 21-19 victory that clinched a playoff spot for the Bears for the second straight season on Christmas Day.",
-      "published": "2026-12-25T23:00:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-dandre-swift-chicago-bears_7441438.jpg?20261225230516"
-    },
-    {
-      "source": "sky",
-      "title": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
-      "link": "https://www.skysports.com/football/news/12040/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
-      "summary": "The top stories and transfer rumours from Saturday's newspapers...",
-      "published": "2026-12-25T16:35:00+00:00",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-england-cricket_7441795.jpg?20261226152228"
     },
     {
       "source": "bbc",
@@ -90,76 +154,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg"
     },
     {
-      "source": "sky",
-      "title": "Aston Villa latest: Buendia pens new Villa deal",
-      "link": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "summary": "",
-      "published": "2026-12-25T10:03:00+00:00",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826"
-    },
-    {
-      "source": "sky",
-      "title": "England's Tribe ruled out of Test series after emergency eye surgery",
-      "link": "https://www.skysports.com/cricket/news/12040/13627356/south-africa-vs-england-cricket-asa-tribe-ruled-out-of-rest-of-test-series-after-illness-and-eye-surgery",
-      "summary": "Asa Tribe has been ruled out of the rest of England's series against South Africa after emergency eye surgery.",
-      "published": "2026-12-25T09:30:00+00:00",
-      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-asa-tribe-england-lions-cricket_7417863.jpg?20261127140118"
-    },
-    {
-      "source": "sky",
-      "title": "Highlights: Jake Paul suffers HUGE KO loss on return to the ring!",
-      "link": "https://www.skysports.com/watch/video/13627357/highlights-jake-paul-suffers-huge-ko-loss-on-return-to-the-ring",
-      "summary": "Jake Paul lost in spectacular fashion to Cedric Doumbe after being caught by a massive left hook in round 6. Watch Jake Paul v Cedric Doumbe exclusively on DAZN.",
-      "published": "2026-12-25T09:28:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-jake-paul-cedric_7441220.jpg?20261225092953"
-    },
-    {
-      "source": "sky",
-      "title": "Archer 'up for the challenge' of new bowling role",
-      "link": "https://www.skysports.com/cricket/news/12040/13627307/south-africa-vs-england-cricket-jofra-archer-talks-new-bowling-role-as-joe-roots-side-target-test-series-win-at-centurion-from-boxing-day",
-      "summary": "Fast bowler Jofra Archer says he is \"open for the challenge\" of his altered role in the England attack after losing new-ball responsibilities to Gus Atkinson.",
-      "published": "2026-12-25T09:00:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-jofra-archer-test-cricket_7441050.jpg?20261224152838"
-    },
-    {
       "source": "guardian",
       "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
       "link": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
       "summary": "The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish listsStory so far Absolutely delighted to have a six-point cushion at the top – even if it’s largely by default, thanks to rivals struggling for consistency. We’ve produced some sparkling football, but it’s been in fits and spurts. The backbone of our title win was the defence co",
       "published": "2026-12-25T08:00:48+00:00",
       "image": "https://i.guim.co.uk/img/media/cf56ec86ba33868815c37732d5b7ad5d9f068c8d/210_0_1832_1466/master/1832.jpg?width=140&quality=85&auto=format&fit=max&s=8903ae5d55caa2aabb715eaa70a012a2"
-    },
-    {
-      "source": "sky",
-      "title": "'Very dangerous' Van Veen 'confident' of denying Littler three-peat",
-      "link": "https://www.skysports.com/darts/news/12040/13626875/world-darts-championship-gian-van-veen-confident-of-title-run-and-takes-lessons-from-past-near-miss-to-luke-littler",
-      "summary": "Gian van Veen insists he is more confident than ever of challenging for a maiden World Darts Championship title and believes he can use the experience of missing out to Luke Littler last year to his advantage.",
-      "published": "2026-12-25T07:00:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-gian-van-veen-darts_7440687.jpg?20261223181701"
-    },
-    {
-      "source": "sky",
-      "title": "Texans sink Eagles in final seconds on Christmas Eve",
-      "link": "https://www.skysports.com/nfl/news/12040/13627344/houston-texans-beat-philadelphia-eagles-after-marvin-harrison-jr-touchdown-in-final-seconds-on-christmas-eve",
-      "summary": "C.J Stroud threw a 29-yard touchdown pass to Marvin Harrison Jr. with 46 seconds left and the Texans batted down Tanner McKee's last-gasp pass in the end zone to beat the Philadelphia&#160;17-13 on a rainy Christmas Eve.",
-      "published": "2026-12-25T06:40:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-marvin-harrison-jr_7441142.jpg?20261225065306"
-    },
-    {
-      "source": "sky",
-      "title": "Britain's Cameron beats Mayer to retain world titles",
-      "link": "https://www.skysports.com/boxing/news/12040/13627332/chantelle-cameron-beats-mikaela-mayer-on-jake-paul-vs-cedric-doumbe-card-to-retain-wbo-and-wba-super-welterweight-world-titles",
-      "summary": "Britain's Chantelle Cameron beat Mikaela Mayer by unanimous decision in their rematch to retain her WBO and WBA super-welterweight world titles in Dubai on Thursday.",
-      "published": "2026-12-25T06:00:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-boxing-chantelle-cameron_7441105.jpg?20261224223828"
-    },
-    {
-      "source": "sky",
-      "title": "Draper to skip Australian Open as comeback delayed",
-      "link": "https://www.skysports.com/tennis/news/12040/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed",
-      "summary": "Jack Draper has decided to skip the Australian Open in January as he continues his recovery from a left arm injury that forced him to miss all four Grand Slams in 2026.",
-      "published": "2026-12-24T18:38:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-jack-draper-2026_7439782.jpg?20261222094339"
     },
     {
       "source": "bbc",
@@ -176,14 +176,6 @@
       "summary": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desiredFor the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest challenger, Mikel Arteta and his players are seemingly strolling to a second successive title",
       "published": "2026-12-24T10:00:03+00:00",
       "image": "https://i.guim.co.uk/img/media/b66e2dd2242fa409a62dc20182415caf66f851c9/0_0_4171_3336/master/4171.jpg?width=140&quality=85&auto=format&fit=max&s=5a285369d0abe9da0ace2b7a68314e88"
-    },
-    {
-      "source": "sky",
-      "title": "Paul knocked out by Doumbe before announcing KSI fight",
-      "link": "https://www.skysports.com/boxing/news/12040/13627335/jake-paul-knocked-out-by-cedric-doumbe-before-revealing-fight-with-ksi-in-chaotic-announcement",
-      "summary": "Former kickboxing world champion Cedric Doumbe knocked out Jake Paul before the YouTuber turned boxer announced a fight with KSI which led to the pair pushing each other.",
-      "published": "2026-12-24T06:01:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-boxing-jake-paul_7441122.jpg?20261225000937"
     },
     {
       "source": "guardian",
@@ -210,6 +202,14 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93ae/live/550429c0-fee8-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
+      "source": "sky",
+      "title": "Leeds latest: Gudmundsson and Stach big doubts for Villa trip",
+      "link": "https://www.skysports.com/football/live-blog/12040/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "summary": "",
+      "published": "2026-12-23T14:38:00+00:00",
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg?20260820165402"
+    },
+    {
       "source": "bbc",
       "title": "Arsenal and Palace last U21 sides to exit EFL Trophy",
       "link": "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo?at_medium=RSS&at_campaign=rss",
@@ -224,14 +224,6 @@
       "summary": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
       "published": "2026-12-22T09:37:14+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4b3/live/d32eaa50-fa29-11f1-89f2-4ff09550d950.jpg"
-    },
-    {
-      "source": "sky",
-      "title": "2026 NFL playoff standings: Bears secure playoff berth",
-      "link": "https://www.skysports.com/nfl/news/12040/13623739/2026nfl-playoff-picture-afc-nfc-seedings-schedule-uk-times-and-how-to-watch-on-road-to-super-bowl-lxi-at-sofi-stadium-in-inglewood-california",
-      "summary": "Which teams are on course to reach the 2026 NFL playoffs? We look at the standings on the road to Super Bowl LXI in Inglewood, California...",
-      "published": "2026-12-22T06:00:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-caleb-williams-nfl_7441456.jpg?20261226010422"
     },
     {
       "source": "bbc",
@@ -512,6 +504,14 @@
       "summary": "Jose Mourinho's tactics pay off as Real Madrid beat Arsenal in the Champions League.",
       "published": "2026-12-10T13:47:11+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3613/live/a71413c0-f483-11f1-aca7-67635249aad1.jpg"
+    },
+    {
+      "source": "sky",
+      "title": "Villa leapfrog Leeds into fifth after calamitous Gruev own goal",
+      "link": "https://www.skysports.com/football/aston-villa-vs-leeds-united/report/559604",
+      "summary": "Aston Villa moved above Leeds United into fifth with a 2-0 win at Villa Park thanks in part to an astonishing own goal by Ilia Gruev.",
+      "published": null,
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-ilia-gruev-leeds-united_7441676.jpg?20261226130545"
     }
   ]
 }
