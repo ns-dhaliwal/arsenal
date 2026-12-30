@@ -1,133 +1,181 @@
 {
-  "lastUpdated": "2026-12-29T19:35:48.073782+00:00",
+  "lastUpdated": "2026-12-30T01:06:13.671913+00:00",
   "articles": [
     {
       "source": "sky",
-      "title": "NBA All-Star Davis heading to Warriors in blockbuster trade",
-      "link": "https://www.skysports.com/nba/news/12040/13628399/anthony-davis-heading-to-golden-state-warriors-in-stunning-trade-with-draymond-green-going-to-washington-wizards",
-      "summary": "Anthony Davis is headed to the Golden State Warriors to play alongside Stephen Curry as part of a blockbuster deal that sends four-time NBA champion Draymond Green to the Washington Wizards, The Associated Press have reported.",
-      "published": "2026-12-29T18:58:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-anthony-davis-washington-wizards_7443833.jpg?20261229190705"
-    },
-    {
-      "source": "sky",
-      "title": "Man Utd latest: Juventus defender on January transfer shortlist",
-      "link": "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "summary": "",
-      "published": "2026-12-29T18:42:00+00:00",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
-    },
-    {
-      "source": "sky",
-      "title": "World Darts Championship: MVG trails Joyce with Littler, Greaves to come LIVE!",
+      "title": "'A big struggle' - MVG drops out of world's top 16 after shock early exit",
       "link": "https://www.skysports.com/darts/live-blog/12040/13627295/world-darts-championship-live-latest-scores-highlights-with-michael-van-gerwen-beau-greaves-and-luke-littler-in-action-at-alexandra-palace",
       "summary": "",
-      "published": "2026-12-29T18:30:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-darts-pdc-world-championship_7442921.jpg?20261228093131"
+      "published": "2026-12-29T23:54:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-michael-van-gerwen_7443859.jpg?20261229194330"
     },
     {
       "source": "sky",
-      "title": "Hull City vs Leeds LIVE!",
-      "link": "https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619",
+      "title": "'My own fault' - Greaves takes positives from 'massive' Worlds run",
+      "link": "https://www.skysports.com/darts/news/12040/13628356/beau-greaves-takes-positives-from-massive-world-darts-championship-run-it-was-my-own-fault",
+      "summary": "While Beau Greaves could not build on her history-making run to the last 16 of the World Darts Championship, she remains proud of her \"massive\" achievement.",
+      "published": "2026-12-29T23:51:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-rob-cross-beau-greaves_7444082.jpg?20261229223214"
+    },
+    {
+      "source": "sky",
+      "title": "Papers: Everton and Man Utd keen on Stones",
+      "link": "https://www.skysports.com/football/news/12040/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk",
+      "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
+      "published": "2026-12-29T23:39:00+00:00",
+      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
+    },
+    {
+      "source": "sky",
+      "title": "Littler eases past Dekker to set up quarter-final with Cross",
+      "link": "https://www.skysports.com/watch/video/13628554/luke-littler-vs-cor-dekker-world-darts-championship-highlights",
+      "summary": "Highlights from the fourth round of the World Darts Championship match between Luke Littler and Cor Dekker at Alexandra Palace.",
+      "published": "2026-12-29T23:19:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-darts-littler-dekker_7444151.jpg?20261229232117"
+    },
+    {
+      "source": "sky",
+      "title": "'He's giving it some there!' - All of fired-up Littler's celebrations",
+      "link": "https://www.skysports.com/watch/video/13628542/world-darts-championship-all-of-fired-up-luke-littlers-celebrations-vs-cor-dekker",
+      "summary": "Relive all of Luke Littler's huge celebrations during his fourth-round win over Cor Dekker at the World Darts Championship.",
+      "published": "2026-12-29T23:05:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-darts-littler_7444120.jpg?20261229230932"
+    },
+    {
+      "source": "sky",
+      "title": "Cross ends Greaves' historic Ally Pally run to book Littler showdown",
+      "link": "https://www.skysports.com/darts/news/12040/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace",
+      "summary": "Rob Cross ended Beau Greaves&#8217; historic run at the World Darts Championship and booked a quarter-final clash with Luke Littler, as Michael van Gerwen suffered a shock exit.",
+      "published": "2026-12-29T23:00:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-beau-greaves-rob-cross_7444116.jpg?20261229230726"
+    },
+    {
+      "source": "guardian",
+      "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+      "link": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+      "summary": "Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission Continue reading...",
+      "published": "2026-12-29T22:44:54+00:00",
+      "image": "https://i.guim.co.uk/img/media/f81d811dbf637976eb1326750ce34b5cd504a410/925_144_1137_910/master/1137.jpg?width=140&quality=85&auto=format&fit=max&s=b4ff9912c8c265934d6cb4fbc8ff94ff"
+    },
+    {
+      "source": "bbc",
+      "title": "Arsenal must use 'special talent' Dowman - Arteta",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+      "published": "2026-12-29T22:31:51+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bcda/live/c0f91dc0-03a7-11f2-a41a-23ad6c33c3a9.jpg"
+    },
+    {
+      "source": "sky",
+      "title": "Everton earn deserved point as Rulli saves Man City",
+      "link": "https://www.skysports.com/watch/video/13628520/everton-0-0-man-city-premier-league-highlights",
+      "summary": "FREE TO WATCH: Highlights from Everton&#8217;s match against Manchester City in the Premier League.",
+      "published": "2026-12-29T22:23:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-man-city-everton_7444074.jpg?20261229222756"
+    },
+    {
+      "source": "sky",
+      "title": "Rulli earns Man City draw with Everton after replacing Donnarumma",
+      "link": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617",
+      "summary": "Everton were the better team as they drew 0-0 with a lacklustre Manchester City side who had Geronimo Rulli to thank for the point having replaced Gianluigi Donnarumma.",
+      "published": "2026-12-29T22:15:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-geronimo-rulli-premier-league_7444044.jpg?20261229221416"
+    },
+    {
+      "source": "sky",
+      "title": "Soucek fires West Ham to win at Southampton",
+      "link": "https://www.skysports.com/football/southampton-vs-west-ham-united/report/560781",
+      "summary": "Tomas Soucek marked his 300th West Ham appearance in style by scoring twice in a 3-0 victory over fellow promotion hopefuls Southampton.",
+      "published": "2026-12-29T22:00:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-taty-castellanos_7444027.jpg?20261229220458"
+    },
+    {
+      "source": "sky",
+      "title": "Moylan hat-trick sees Cardiff win at Birmingham in seven-goal epic",
+      "link": "https://www.skysports.com/football/birmingham-city-vs-cardiff-city/report/560774",
+      "summary": "Jack Moylan scored a stunning hat-trick as 10-man Cardiff upset Birmingham 4-3 at St Andrew's at Knighthead Park in a Sky Bet Championship thriller.",
+      "published": "2026-12-29T22:00:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-efl-championship_7443998.jpg?20261229215139"
+    },
+    {
+      "source": "sky",
+      "title": "Cross and Greaves play out Ally Pally thriller!",
+      "link": "https://www.skysports.com/watch/video/13628478/beau-greaves-vs-rob-cross-world-darts-championship-highlights",
+      "summary": "Highlights from the fourth round of the World Darts Championship match between Beau Greaves and Rob Cross at Alexandra Palace.",
+      "published": "2026-12-29T21:53:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/sky-sports-beau-greaves-darts_7444016.jpg?20261229215745"
+    },
+    {
+      "source": "sky",
+      "title": "Stoke rise to second after win at Bristol City",
+      "link": "https://www.skysports.com/football/bristol-city-vs-stoke-city/report/560775",
+      "summary": "Stoke strengthened their bid for automatic promotion from the Sky Bet Championship as second-half goals from Bae Jun-ho, Bosun Lawal and Justin Devenny earned a 3-0 victory over relegation candidates Bristol City at Ashton Gate.",
+      "published": "2026-12-29T21:45:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-bristol-city-stoke_7443936.jpg?20261229211343"
+    },
+    {
+      "source": "sky",
+      "title": "Sheff Utd fight back to hold Derby",
+      "link": "https://www.skysports.com/football/derby-county-vs-sheffield-united/report/560777",
+      "summary": "Ben Brereton Diaz dealt a blow to his former club Derby as Sheffield United fought back to earn a 2-2 draw at rain-lashed Pride Park.",
+      "published": "2026-12-29T21:45:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-carlton-morris-derby_7443946.jpg?20261229212154"
+    },
+    {
+      "source": "sky",
+      "title": "Millwall hit back to beat Portsmouth in thriller",
+      "link": "https://www.skysports.com/football/millwall-vs-portsmouth/report/560779",
+      "summary": "Two late goals from Tairyk Arconte completed a dramatic comeback as Millwall stunned Portsmouth 4-2 in a thrilling Championship clash at The Den.",
+      "published": "2026-12-29T21:45:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-efl-millwall-portsmouth_7443978.jpg?20261229214618"
+    },
+    {
+      "source": "sky",
+      "title": "Burnley finally win their first home game of 2026 at the last time of asking",
+      "link": "https://www.skysports.com/football/burnley-vs-lincoln-city/report/560776",
+      "summary": "Max Alleyne ended Burnley's 437-day wait for a home league victory as they overcame the sending off of captain Josh Cullen to beat Lincoln 1-0.",
+      "published": "2026-12-29T21:45:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-efl-championship_7443994.jpg?20261229214918"
+    },
+    {
+      "source": "sky",
+      "title": "Norwich edge past Charlton",
+      "link": "https://www.skysports.com/football/norwich-city-vs-charlton-athletic/report/560780",
+      "summary": "Anthony Musaba's rich vein of form continued as his first-half goal guided Norwich to a hard-fought 1-0 victory over Charlton at Carrow Road.",
+      "published": "2026-12-29T21:45:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-efl-championship_7443971.jpg?20261229214244"
+    },
+    {
+      "source": "sky",
+      "title": "Boro see off Bolton to end year top",
+      "link": "https://www.skysports.com/football/middlesbrough-vs-bolton-wanderers/report/560778",
+      "summary": "Middlesbrough will end the year sitting pretty at the top of the Sky Bet Championship after narrowly beating in-form Bolton 3-2 at the Riverside Stadium.",
+      "published": "2026-12-29T21:45:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-middlesbrough-bolton_7443935.jpg?20261229211322"
+    },
+    {
+      "source": "sky",
+      "title": "Bottom side Preston stun West Brom with six-goal thrashing",
+      "link": "https://www.skysports.com/football/west-bromwich-albion-vs-preston-north-end/report/560784",
+      "summary": "Preston turned the form book on its head to thrash West Brom 6-0 in the Sky Bet Championship at The Hawthorns.",
+      "published": "2026-12-29T21:30:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-preston-north-end_7444015.jpg?20261229215710"
+    },
+    {
+      "source": "sky",
+      "title": "Marmoush scores but wasteful Spurs draw with Brighton",
+      "link": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/report/559623",
+      "summary": "Omar Marmoush scored on his return to the Spurs side but then missed a sitter in an entertaining 1-1 draw with high-flying Brighton in north London, which also saw Pedro Porro strike a post when clean through on goal in the final minutes.",
+      "published": "2026-12-29T21:30:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-omar-marmoush-premier-league_7443852.jpg?20261229193733"
+    },
+    {
+      "source": "sky",
+      "title": "EFL latest: Appleton set for Oxford return, Ramsey close to Bristol City move",
+      "link": "https://www.skysports.com/football/live-blog/12040/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
       "summary": "",
-      "published": "2026-12-29T18:16:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-hull_7439119.jpg?20261221092238"
-    },
-    {
-      "source": "sky",
-      "title": "Donnarumma benched for Man City at Everton LIVE!",
-      "link": "https://www.skysports.com/football/everton-vs-manchester-city/live/559617",
-      "summary": "",
-      "published": "2026-12-29T18:00:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-donnarumma-man-city_7442218.jpg?20261226232713"
-    },
-    {
-      "source": "sky",
-      "title": "Spurs vs Brighton LIVE!",
-      "link": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/live/559623",
-      "summary": "",
-      "published": "2026-12-29T18:00:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-spurs_7439113.jpg?20261221091958"
-    },
-    {
-      "source": "sky",
-      "title": "Ferrari hold talks with Horner and other candidates",
-      "link": "https://www.skysports.com/f1/news/12040/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates",
-      "summary": "Ferrari have held talks with Christian Horner as they evaluate who will replace Fred Vasseur as team principal, Sky Sports News understands.",
-      "published": "2026-12-29T17:42:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-christian-horner_7443817.jpg?20261229182037"
-    },
-    {
-      "source": "sky",
-      "title": "Bunting ends Van Barneveld's run to cruise into last 16 of Worlds",
-      "link": "https://www.skysports.com/darts/news/12040/13628301/world-darts-championship-stephen-bunting-dominates-raymond-van-barneveld-as-dave-chisnall-and-cam-crabtree-both-win",
-      "summary": "Two-time semi-finalist Stephen Bunting brought Raymond van Barneveld's World Darts Championship campaign to an end with victory over the Dutch icon on Tuesday afternoon.",
-      "published": "2026-12-29T17:00:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-stephen-bunting-raymond-van-barneveld_7443802.jpg?20261229171847"
-    },
-    {
-      "source": "sky",
-      "title": "Gudjohnsen heads Blackburn in front at Wrexham LIVE!",
-      "link": "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/live/560785",
-      "summary": "",
-      "published": "2026-12-29T16:30:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-blackb-blackburn_7443847.jpg?20261229192759"
-    },
-    {
-      "source": "sky",
-      "title": "Smokehouse continues dream season for Snowden and Sheehan",
-      "link": "https://www.skysports.com/racing/news/12040/13628375/newbury-smokehouse-continues-dream-season-for-jamie-snowden-and-gavin-sheehan",
-      "summary": "Jamie Snowden&#8217;s Smokehouse dug deep to cause a minor surprise in the Coral Challow Novices&#8217; Hurdle at Newbury.",
-      "published": "2026-12-29T16:11:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-racing-smokehouse_7443767.jpg?20261229161628"
-    },
-    {
-      "source": "sky",
-      "title": "'England batting weak and awful - but Fleming will have serious words'",
-      "link": "https://www.skysports.com/cricket/news/12040/13628361/nasser-hussain-says-england-batting-awful-in-second-test-defeat-to-south-africa-but-confident-stephen-fleming-will-have-serious-words",
-      "summary": "Sky Sports' Nasser Hussain branded England's batting \"awful\" and \"weak\" as they tumbled to a heavy, series-levelling loss to South Africa on the fourth day at Centurion.",
-      "published": "2026-12-29T15:45:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-jordan-cox-dismissal_7443748.jpg?20261229152721"
-    },
-    {
-      "source": "sky",
-      "title": "Fleming: Brook uncomfortable to watch at times and must trust instinct",
-      "link": "https://www.skysports.com/cricket/news/12040/13628348/stephen-fleming-urges-smart-harry-brook-to-trust-instincts-but-admits-england-batter-can-be-uncomfortable-to-watch",
-      "summary": "England head coach Stephen Fleming urged Harry Brook to trust his instincts to find a style that suits him, but admitted the batsman's brand of cricket can be \"uncomfortable to watch at times\".",
-      "published": "2026-12-29T14:42:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-harry-brook_7443548.jpg?20261229100934"
-    },
-    {
-      "source": "sky",
-      "title": "Balogun controversy had negative impact on USA's World Cup, admits Pochettino",
-      "link": "https://www.skysports.com/football/live-blog/12040/12507208/football-latest-news-gossip",
-      "summary": "",
-      "published": "2026-12-29T14:00:00+00:00",
-      "image": "https://e2.365dm.com/26/09/1920x1080/skysports-mauricio-pochettino_7346130.jpg?20260909143007"
-    },
-    {
-      "source": "sky",
-      "title": "Chelsea latest: Joao Pedro avoids serious knee injury",
-      "link": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "summary": "",
-      "published": "2026-12-29T12:19:00+00:00",
-      "image": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829"
-    },
-    {
-      "source": "sky",
-      "title": "Key Red Bull duo sign long-term contract extensions",
-      "link": "https://www.skysports.com/f1/live-blog/12040/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-      "summary": "",
-      "published": "2026-12-29T12:00:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7424010.jpg?20261204103302"
-    },
-    {
-      "source": "sky",
-      "title": "England's batters crumble in second-Test defeat against South Africa",
-      "link": "https://www.skysports.com/cricket/news/12040/13628290/englands-batters-crumble-to-second-test-defeat-against-south-africa-as-kagiso-rabada-rips-through-tourists-top-order",
-      "summary": "A ferocious Kagiso Rabada decimated England's top order as Joe Root's side crumbled to a 191-run defeat on day four of the second Test, with South Africa levelling the three-match series 1-1 heading to Cape Town.",
-      "published": "2026-12-29T10:44:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-joe-root_7443577.jpg?20261229164615"
+      "published": "2026-12-29T20:42:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ramsey-oxford_7441578.jpg?20261226102857"
     },
     {
       "source": "guardian",
@@ -168,22 +216,6 @@
       "summary": "‘What was good enough is not good enough this year’Gunners dropped points at struggling Palace on SundayDavid Raya says Arsenal’s Premier League title triumph from last season counts for nothing on the mission to win it again and feels his team must adapt to an ever-evolving, more difficult competition. The goalkeeper was fuming to concede an 80th-minute equaliser at Crystal Palace on Sunday as Ar",
       "published": "2026-12-28T13:00:20+00:00",
       "image": "https://i.guim.co.uk/img/media/be83831ace78a9054b00a559d7c9eb46ac5015dc/157_0_2750_2201/master/2750.jpg?width=140&quality=85&auto=format&fit=max&s=c3580b1a4b75bede0cb5c1265aa77259"
-    },
-    {
-      "source": "sky",
-      "title": "Fulham latest: I am right man to turn things around, insists Arbeloa",
-      "link": "https://www.skysports.com/football/live-blog/12040/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "summary": "",
-      "published": "2026-12-28T12:00:00+00:00",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855"
-    },
-    {
-      "source": "sky",
-      "title": "Aston Villa latest: Emery 'expects even more' from Manzambi and Jackson",
-      "link": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "summary": "",
-      "published": "2026-12-28T08:00:00+00:00",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826"
     },
     {
       "source": "bbc",
@@ -266,14 +298,6 @@
       "image": "https://i.guim.co.uk/img/media/e379f4d73ed56bb3070d518b7279a6015f51b5ea/360_95_2886_2309/master/2886.jpg?width=140&quality=85&auto=format&fit=max&s=72f1a2719bc21c376530453a4a453afc"
     },
     {
-      "source": "sky",
-      "title": "Spurs latest: Tottenham in talks to appoint second sporting director",
-      "link": "https://www.skysports.com/football/live-blog/12040/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "summary": "",
-      "published": "2026-12-26T08:28:00+00:00",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557"
-    },
-    {
       "source": "bbc",
       "title": "66 goals in 10 games - the most remarkable day in English football history?",
       "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
@@ -328,14 +352,6 @@
       "summary": "Arsenal manager Mikel Arteta joked about the challenge of stepping up from being part of the backroom staff to becoming the man in charge.",
       "published": "2026-12-23T15:58:29+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93ae/live/550429c0-fee8-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "source": "sky",
-      "title": "Coventry latest: Lampard aiming to address squad balance in January",
-      "link": "https://www.skysports.com/football/live-blog/12040/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "summary": "",
-      "published": "2026-12-23T15:00:00+00:00",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-coventry-club-blog_7326694.jpg?20260820165142"
     },
     {
       "source": "bbc",
@@ -482,14 +498,6 @@
       "image": "https://i.guim.co.uk/img/media/ab48e42cca5bb4f4aa1b74e54047b7dd6e0e0443/186_0_2190_1752/master/2190.jpg?width=140&quality=85&auto=format&fit=max&s=1d815eb384a07d2b9d0357ba75af7b37"
     },
     {
-      "source": "guardian",
-      "title": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
-      "link": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal",
-      "summary": "Arsenal host relegation-threatened rivals on Sunday‘When they have to compete they’re going to do it’Mikel Arteta has backed his old friend Mauricio Pochettino to steer Manchester United away from relegation trouble and is wary of underestimating their threat before Sunday’s Premier League meeting at the Emirates Stadium.United won 3-2 at Arsenal last season under Michael Carrick but are yet to pi",
-      "published": "2026-12-18T15:51:22+00:00",
-      "image": "https://i.guim.co.uk/img/media/d6f5d50a712df62b18d8581c66663dc89d9eba01/221_0_3824_3060/master/3824.jpg?width=140&quality=85&auto=format&fit=max&s=dcfd3d5857ff79c96ae0a6897ec9469e"
-    },
-    {
       "source": "bbc",
       "title": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
       "link": "https://www.bbc.co.uk/sport/football/videos/cj3vggg6rwd0o?at_medium=RSS&at_campaign=rss",
@@ -504,14 +512,6 @@
       "summary": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
       "published": "2026-12-17T08:43:19+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c38/live/05f41060-f935-11f1-a6e4-e9bb739c70df.jpg"
-    },
-    {
-      "source": "bbc",
-      "title": "Arsenal won title despite most injuries in Europe",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
-      "summary": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
-      "published": "2026-12-16T15:00:09+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg"
     }
   ]
 }
