@@ -1,6 +1,70 @@
 {
-  "lastUpdated": "2026-12-30T22:37:56.853317+00:00",
+  "lastUpdated": "2026-12-31T03:20:22.029523+00:00",
   "articles": [
+    {
+      "source": "sky",
+      "title": "Kilmarnock 2-1 Falkirk",
+      "link": "https://www.skysports.com/watch/video/13628809/kilmarnock-2-1-falkirk-scottish-premiership-highlights",
+      "summary": "Watch Premiership highlights from Scottish Premiership match between Kilmarnock and Falkirk",
+      "published": "2026-12-31T00:21:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/23dc35421779b5c8a2e831c8308852812c217beb834143e020aba0cbbb2d3ee5_7444881.jpg?20261231002250"
+    },
+    {
+      "source": "sky",
+      "title": "Aberdeen 1-1 Motherwell",
+      "link": "https://www.skysports.com/watch/video/13628804/aberdeen-1-1-motherwell-scottish-premiership-highlights",
+      "summary": "Watch the highlights from the Scottish Premiership match between Aberdeen and Motherwell.",
+      "published": "2026-12-31T00:10:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/fefa12ca9143d37a68834f67e48f29f286a4416a8da841c39f54393605e45c2d_7444874.jpg?20261231000627"
+    },
+    {
+      "source": "bbc",
+      "title": "How Arsenal keep finding different ways to win",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Match of the Day pundit Stephen Warnock breaks down how Arsenal keep finding different ways to win in the Premier League, including in their 2-1 victory over Fulham at Craven Cottage.",
+      "published": "2026-12-30T23:55:58+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2369/live/e3cbd570-04a8-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "source": "sky",
+      "title": "What a way to end 2026! Joyce beats Chisnall in Ally Pally THRILLER!",
+      "link": "https://www.skysports.com/watch/video/13628806/what-a-way-to-end-2026-ryan-joyce-beats-dave-chisnall-in-ally-pally-thriller",
+      "summary": "Highlights of Ryan Joyce against Dave Chisnall in a thriller at Ally Pally!",
+      "published": "2026-12-30T23:52:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-chisnall-darts_7444872.jpg?20261230235934"
+    },
+    {
+      "source": "bbc",
+      "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+      "published": "2026-12-30T23:45:38+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e81f/live/12a85290-04a6-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "source": "sky",
+      "title": "Papers: Arsenal encouraged by Leipzig to wait until summer for Nusa",
+      "link": "https://www.skysports.com/football/news/12040/13628797/arsenal-encouraged-by-rb-leipzig-to-wait-until-summer-transfer-window-for-antonio-nusa-paper-talk",
+      "summary": "The top stories and transfer rumours from Thursday's newspapers...",
+      "published": "2026-12-30T23:20:00+00:00",
+      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
+    },
+    {
+      "source": "bbc",
+      "title": "Mikel Arteta post-match interview - Fulham 1-2 Arsenal",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cjwyyld39d6po?at_medium=RSS&at_campaign=rss",
+      "summary": "Arsenal manager Mikel Arteta reacts after his side come from behind to beat Fulham 2-1 and move six points clear at the top of the Premier League.",
+      "published": "2026-12-30T22:59:23+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd44/live/b07e0a90-04a2-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "source": "bbc",
+      "title": "Alvaro Arbeloa post-match interview - Fulham 1-2 Arsenal",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cwdrrjx0nry1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Fulham head coach Alvaro Arbeloa reacts after his side lose 2-1 at home to Arsenal in the Premier League.",
+      "published": "2026-12-30T22:54:55+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ed/live/292b4410-049b-11f2-857b-116d6e26972c.jpg"
+    },
     {
       "source": "sky",
       "title": "Norris, Bairstow feature on King's New Year's Honours list",
@@ -8,6 +72,14 @@
       "summary": "Lando Norris and Jonny Bairstow are among several sports stars to have been recognised on the King's New Year's Honours list. &#160;&#160;",
       "published": "2026-12-30T22:30:00+00:00",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lando-norris-mclaren_7444271.jpg?20261230100943"
+    },
+    {
+      "source": "sky",
+      "title": "Musetti sess off Djokovic comeback to win lucrative Six Kings Slam",
+      "link": "https://www.skysports.com/tennis/news/12040/13628653/six-kings-slam-lorenzo-musetti-beats-novak-djokovic-in-three-set-final-to-win-lucrative-exhibition-event-in-saudi-arabia",
+      "summary": "Lorenzo Musetti downed Novak Djokovic and bagged himself a huge payday as he took another big-name scalp to win the Six Kings Slam exhibition event in Riyadh.",
+      "published": "2026-12-30T22:30:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-lorenzo-musetti-novak-djokovic_7444820.jpg?20261230224316"
     },
     {
       "source": "bbc",
@@ -26,92 +98,52 @@
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-morgan-rogers-chelsea_7444768.jpg?20261230220435"
     },
     {
-      "source": "sky",
-      "title": "Liverpool put five past 10-man Villa in astonishing turnaround",
-      "link": "https://www.skysports.com/football/aston-villa-vs-liverpool/report/559614",
-      "summary": "Liverpool produced an astonishing comeback from two down to defeat 10-man Aston Villa 5-2 at Villa Park and end their opponents&#8217; 13-game unbeaten run.",
-      "published": "2026-12-30T22:15:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-federico-chiesa-liverpool_7444747.jpg?20261230215911"
-    },
-    {
       "source": "guardian",
       "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
       "link": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
-      "summary": "The bongs of the new year clock, uncertain times abroad, the old order yielding to new. But some things at least seem fixed. Death, April tax demand. And Arsenal are somehow six points clear in the Premier League.In many ways this 2-1 victory was a statement performance at Craven Cottage from the champions and league leaders. And that statement was: we’re not really that good, but we will keep com",
+      "summary": "The bongs of the new year clock, uncertain times abroad, the old order yielding to new. But some things seem immutably fixed. Death. April tax demands. And Arsenal somehow still six points clear in this slow bicycle race of a Premier League season.In many ways this 2-1 defeat of Fulham was a statement performance from the champions. And that statement was: we’re not really that good, but we will k",
       "published": "2026-12-30T21:47:14+00:00",
-      "image": "https://i.guim.co.uk/img/media/58ff27203223c3fba2b70a90fa82e14a208baa13/824_0_6234_4986/master/6234.jpg?width=140&quality=85&auto=format&fit=max&s=35375465fda2da1d21a18fa7883b75d4"
+      "image": "https://i.guim.co.uk/img/media/7655a3f0ea6137341bd19b7865003636a207ff9f/843_0_5548_4441/master/5548.jpg?width=140&quality=85&auto=format&fit=max&s=a60e6d43e9fdf755285b0007e732ca5f"
     },
     {
       "source": "sky",
-      "title": "Duran at the double as Celtic remain in touch at the top",
-      "link": "https://www.skysports.com/football/dundee-united-vs-celtic/report/558454",
-      "summary": "Camilo Duran scored twice against Dundee United to earn Celtic a 2-1 win and ensure they lost no more ground on Rangers ahead of their trip to Ibrox.",
+      "title": "Motherwell hold off Aberdeen after Fadinger red card to earn a point",
+      "link": "https://www.skysports.com/football/aberdeen-vs-motherwell/report/558453",
+      "summary": "Aberdeen failed to make their extra man count as Motherwell held on to claim a battling point in a scrappy 1-1 Scottish Premiership draw at Pittodrie.",
       "published": "2026-12-30T21:35:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-duran-camilo-celtic_7444732.jpg?20261230215030"
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-lukas-fadinger-aberdeen_7444844.jpg?20261230230357"
     },
     {
       "source": "sky",
-      "title": "Kim shines as table-topping Rangers beat Dundee to extend winning run",
-      "link": "https://www.skysports.com/football/rangers-vs-dundee/report/558457",
-      "summary": "Minsu Kim scored his sixth goal in six games as Rangers ended the year in style with a 3-0 victory over 10-man Dundee to extend their winning run to 11 games.",
+      "title": "Reus saves last-gasp penalty as Hearts hold on for point at St Johnstone",
+      "link": "https://www.skysports.com/football/st-johnstone-vs-hearts/report/558458",
+      "summary": "Hearts goalkeeper Beau Reus made a late penalty save to deny St Johnstone's Josh Campbell in a 0-0 draw at McDiarmid Park.",
       "published": "2026-12-30T21:35:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-rangers-minsu-kim_7444756.jpg?20261230220148"
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-hearts-st-johnstone_7444828.jpg?20261230225246"
     },
     {
       "source": "sky",
-      "title": "Thiago plays key role as Brentford overcome 10-man Coventry",
-      "link": "https://www.skysports.com/football/coventry-city-vs-brentford/report/559615",
-      "summary": "Igor Thiago scored one goal and set up the other two as Brentford earned a 3-1 victory over 10-man Coventry.",
-      "published": "2026-12-30T21:30:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-igor-thiago-brentford_7444606.jpg?20261230202003"
+      "title": "Kilmarnock off the bottom as Hugill's double sees off Falkirk",
+      "link": "https://www.skysports.com/football/kilmarnock-vs-falkirk/report/558456",
+      "summary": "Joe Hugill struck twice to lift Kilmarnock off the foot of the Scottish Premiership table with a 2-1 victory over Falkirk at Rugby Park.",
+      "published": "2026-12-30T21:35:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-joe-hugill-kilmarnock_7444812.jpg?20261230223545"
     },
     {
       "source": "sky",
-      "title": "Man Utd beat Sunderland to ease relegation fears",
-      "link": "https://www.skysports.com/football/manchester-united-vs-sunderland/report/559621",
-      "summary": "Manchester United ended 2026 with back-to-back wins for the first time this season as Bruno Fernandes atoned for a penalty miss by getting on the scoresheet in a 2-0 victory over Sunderland.",
-      "published": "2026-12-30T21:30:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-man-utd_7444646.jpg?20261230210229"
+      "title": "Klidje scores winner as Hibs beat St Mirren",
+      "link": "https://www.skysports.com/football/hibernian-vs-st-mirren/report/558455",
+      "summary": "Hibs striker Thibault Klidje's early strike was enough to see off St Mirren in a 1-0 win and hand the hosts a much-needed victory in a congested battle at the Scottish Premiership basement.",
+      "published": "2026-12-30T21:35:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-hibernian-thibault_7444789.jpg?20261230221803"
     },
     {
       "source": "sky",
-      "title": "Newcastle booed off after surrendering two-goal lead in Forest draw",
-      "link": "https://www.skysports.com/football/newcastle-united-vs-nottingham-forest/report/559622",
-      "summary": "Newcastle were booed off after Nottingham Forest extended their dismal home record, coming from two goals down to snatch a 2-2 draw at St James&#8217; Park in a classic game of two halves.",
-      "published": "2026-12-30T21:30:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-morgan-gibbs-white_7444657.jpg?20261230210535"
-    },
-    {
-      "source": "sky",
-      "title": "Bournemouth end winless run to keep Palace in drop zone",
-      "link": "https://www.skysports.com/football/crystal-palace-vs-bournemouth/report/559616",
-      "summary": "Bournemouth ended their seven-game winless run with a 2-0 victory over Crystal Palace at Selhurst Park, leaving Thomas Frank's side to finish 2026 in the Premier League relegation zone.",
-      "published": "2026-12-30T21:30:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-david-brooks-bournemouth_7444704.jpg?20261230213505"
-    },
-    {
-      "source": "sky",
-      "title": "Arsenal edge past Fulham to go six clear as pressure heaps on Arbeloa",
-      "link": "https://www.skysports.com/football/fulham-vs-arsenal/report/559618",
-      "summary": "Arsenal moved six points clear at the top of the Premier League with a 2-1 victory over Fulham, increasing the pressure of Alvaro Arbeloa at Craven Cottage.",
-      "published": "2026-12-30T21:28:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-christos-tzolis-arsenal_7444607.jpg?20261230202040"
-    },
-    {
-      "source": "sky",
-      "title": "Reaction as Liverpool score five to beat 10-man Villa LIVE!",
-      "link": "https://www.skysports.com/football/aston-villa-vs-liverpool/live/559614",
-      "summary": "",
-      "published": "2026-12-30T18:45:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lewis-koumas-liverpool_7444786.jpg?20261230221543"
-    },
-    {
-      "source": "sky",
-      "title": "World Darts Championship: Joyce leads Chisnall after Humphries wins LIVE!",
+      "title": "Humphries reveals second world title would mean more than first",
       "link": "https://www.skysports.com/darts/live-blog/12040/13628306/world-darts-championship-latest-scores-highlights-with-martin-schindler-daryl-gurney-and-gary-anderson-in-action-at-alexandra-palace",
       "summary": "",
       "published": "2026-12-30T18:40:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-ryan-joyce-darts_7444801.jpg?20261230222349"
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-darts-luke-humphries_7444649.jpg?20261230210255"
     },
     {
       "source": "sky",
@@ -139,19 +171,19 @@
     },
     {
       "source": "sky",
-      "title": "A huge year of women's sport awaits in 2027! The key storylines to follow",
-      "link": "https://www.skysports.com/football/story-telling/12040/13625469/womens-world-cup-british-irish-lions-womens-tour-and-the-womens-ashes-the-unmissable-womens-sporting-events-in-2027",
-      "summary": "From the Women's Football World Cup to the first-ever Women's British and Irish Lions Women's tour, take a look at the biggest women's sporting events coming up in 2027.",
-      "published": "2026-12-30T16:00:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-womens-sport-2027_7436915.jpg?20261218205327"
-    },
-    {
-      "source": "sky",
       "title": "Wolff reveals 'yellow card' warning from go-karting son",
       "link": "https://www.skysports.com/f1/news/12040/13622098/mercedes-boss-toto-wolff-opens-up-on-being-a-parent-to-child-in-motorsport-with-son-in-go-karting",
       "summary": "Mercedes boss Toto Wolff has opened up on the experience of being a racing parent, admitting he has already received a \"yellow card\" from his young son for showing too much emotion at kart tracks.",
       "published": "2026-12-30T15:22:00+00:00",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-toto-wolff-mercedes_7430542.jpg?20261211145112"
+    },
+    {
+      "source": "sky",
+      "title": "Humphries cruises into Worlds quarter-finals as Joyce survives Chisnall fightback",
+      "link": "https://www.skysports.com/darts/news/12040/13628630/world-darts-championship-luke-humphries-cruises-through-to-quarter-finals-as-ryan-joyce-holds-off-epic-dave-chisnall-comeback",
+      "summary": "Luke Humphries kept his bid for a second World Darts Championship title on track with a 4-1 victory over Jermaine Wattimena, booking his place in the quarter-finals where he will face Andrew Gilding.",
+      "published": "2026-12-30T13:19:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-luke-humphries-darts_7444804.jpg?20261230222454"
     },
     {
       "source": "sky",
@@ -163,19 +195,19 @@
     },
     {
       "source": "sky",
-      "title": "England to consider batting Root at No 3 in Cape Town Test",
-      "link": "https://www.skysports.com/cricket/news/12040/13628625/england-could-move-joe-root-to-no-3-for-deciding-test-match-vs-south-africa-with-harry-brook-jumping-up-to-no-4",
-      "summary": "England will consider moving Joe Root up the order to No 3 for the series-deciding third Test against South Africa in Cape Town after Jamie Smith's toils in that spot at Centurion.",
-      "published": "2026-12-30T12:30:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-joe-root-england-test-cricket_7437117.jpg?20261219093519"
-    },
-    {
-      "source": "sky",
       "title": "Loughnane breaks record for most winners in a calendar year",
       "link": "https://www.skysports.com/racing/news/12040/13628601/billy-loughnane-champion-jockey-breaks-record-for-most-winners-in-a-calendar-year",
       "summary": "Billy Loughnane ended his 2026 pursuit of personal milestones on Wednesday, finally passing Sir AP McCoy's 2002 total of 306 winners.",
       "published": "2026-12-30T09:44:00+00:00",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-loughnane-racing_7444267.jpg?20261230094900"
+    },
+    {
+      "source": "sky",
+      "title": "Hits and misses: Rashford emerges as Poch's main man",
+      "link": "https://www.skysports.com/football/news/12040/13626519/premier-league-hits-and-misses-marcus-rashford-emerges-as-mauricio-pochettinos-main-man",
+      "summary": "",
+      "published": "2026-12-29T23:00:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-marcus-rashford-manchester-united_7444537.jpg?20261230193644"
     },
     {
       "source": "guardian",
@@ -450,14 +482,6 @@
       "image": "https://i.guim.co.uk/img/media/e70da7012c4fad22ba2aa633ce943a89c0f654bc/418_0_3257_2605/master/3257.jpg?width=140&quality=85&auto=format&fit=max&s=ebdc1eb2a6354b8f61a12775a2b285bd"
     },
     {
-      "source": "bbc",
-      "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
-      "published": "2026-12-20T21:30:14+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4044/live/a25796e0-fcb7-11f1-95bb-413e7878ef9a.jpg"
-    },
-    {
       "source": "guardian",
       "title": "‘It won’t happen to Manchester United’: Fernandes confident drop can be avoided",
       "link": "https://www.theguardian.com/football/2026/dec/20/manchester-united-bruno-fernandes-mauricio-pochettino-arsenal-premier-league",
@@ -482,36 +506,12 @@
       "image": "https://i.guim.co.uk/img/media/ba77b225da521223e48d0a793569ed92e8e615a9/72_145_4818_3855/master/4818.jpg?width=140&quality=85&auto=format&fit=max&s=1e0a32cd692bf8cea0ef6061da15f811"
     },
     {
-      "source": "bbc",
-      "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
-      "summary": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
-      "published": "2026-12-20T18:28:51+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f40e/live/a8cd6a30-fc9f-11f1-b58d-1b7a227a3a13.jpg"
-    },
-    {
-      "source": "bbc",
-      "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
-      "published": "2026-12-19T22:30:48+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cb2/live/8e1253c0-fb2a-11f1-8cff-032d5705a4e0.jpg"
-    },
-    {
       "source": "guardian",
       "title": "‘I am very grateful’: no seven-year itch for Arsenal’s milestone man Mikel Arteta",
       "link": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years",
       "summary": "Sunday against Manchester United will be exactly seven years since he arrived, but the Basque still has plenty left in the tankOver the past couple of years, Mikel Arteta has developed an early-morning habit to help provide some clarity before his day begins. “Today I woke up at 5.30am, no alarm. I was fresh,” says the Arsenal manager on the eve of his seventh anniversary in charge. “I went down a",
       "published": "2026-12-19T22:30:48+00:00",
       "image": "https://i.guim.co.uk/img/media/bfdd5bc96169cf55e2ea429a99f15e3883481fb1/417_0_4170_3336/master/4170.jpg?width=140&quality=85&auto=format&fit=max&s=15bfd19f566a51fa8a147749540385b2"
-    },
-    {
-      "source": "bbc",
-      "title": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cj3vggg6rwd0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Arsenal fan MK and Man Utd fan Beth Tucker give their thoughts ahead of their clubs' Premier League showdown on Sunday at the Emirates",
-      "published": "2026-12-18T10:58:14+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f66a/live/c609b5b0-fad1-11f1-857b-116d6e26972c.jpg"
     }
   ]
 }
