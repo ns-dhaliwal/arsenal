@@ -1,13 +1,109 @@
 {
-  "lastUpdated": "2027-01-01T17:52:57.037446+00:00",
+  "lastUpdated": "2027-01-01T23:08:42.980650+00:00",
   "articles": [
     {
       "source": "sky",
-      "title": "Donovan doubles Sheffield Utd's lead with STUNNER!",
-      "link": "https://www.skysports.com/watch/video/13629173/romelle-donovan-doubles-sheffield-utds-lead-with-stunner-over-burnley",
-      "summary": "Romelle Donovan doubles Sheffield United's lead over Burnley.",
-      "published": "2027-01-01T17:44:00+00:00",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-football-sheffield-utd_7445795.jpg?20270101174710"
+      "title": "Why Littler vs Humphries semi-final will be 'absolute belter'",
+      "link": "https://www.skysports.com/darts/live-blog/12040/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace",
+      "summary": "",
+      "published": "2027-01-01T23:01:00+00:00",
+      "image": "https://e0.365dm.com/26/09/1920x1080/skysports-luke-littler-luke-humphries_7354383.jpg?20260917102401"
+    },
+    {
+      "source": "sky",
+      "title": "Arteta: Saka closing in on Arsenal return against Ipswich",
+      "link": "https://www.skysports.com/football/news/12040/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
+      "summary": "Arsenal forward Bukayo Saka could return from injury when the Gunners face Ipswich on Saturday, according to manager Mikel Arteta.",
+      "published": "2027-01-01T22:30:00+00:00",
+      "image": "https://e1.365dm.com/26/10/1920x1080/skysports-premier-league-arsenal_7380052.jpg?20261018171440"
+    },
+    {
+      "source": "sky",
+      "title": "Leeds latest: Champions League hopes 'a reality' - but where will Leeds finish?",
+      "link": "https://www.skysports.com/football/live-blog/12040/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "summary": "",
+      "published": "2027-01-01T22:30:00+00:00",
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg?20260820165402"
+    },
+    {
+      "source": "sky",
+      "title": "Littler beats Cross in thriller to set up Humphries showdown",
+      "link": "https://www.skysports.com/darts/news/12040/13629113/world-darts-championship-luke-littler-books-luke-humphries-semi-final-after-beating-rob-cross-in-alexandra-palace-thriller",
+      "summary": "Luke Littler set up a semi-final showdown with Luke Humphries at the World Darts Championship after beating Rob Cross 5-3 in an Alexandra Palace thriller.",
+      "published": "2027-01-01T22:25:00+00:00",
+      "image": "https://e2.365dm.com/27/01/1920x1080/skysports-darts-luke-littler_7445973.jpg?20270101221002"
+    },
+    {
+      "source": "sky",
+      "title": "Calvert-Lewin: Scoring against Everton was about more than football",
+      "link": "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
+      "summary": "Leeds striker Dominic Calvert-Lewin said his goal against former club Everton was about \"more than football\" after revealing the emotional toll of receiving death threats in the wake of his Toffees' exit.",
+      "published": "2027-01-01T22:17:00+00:00",
+      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-calvert-lewin-everton_7445988.jpg?20270101223511"
+    },
+    {
+      "source": "sky",
+      "title": "Papers: Man Utd open talks for defender amid PSG interest",
+      "link": "https://www.skysports.com/football/news/12040/13629206/man-utd-open-talks-with-paris-fc-to-sign-defender-mohamed-sylla-with-psg-also-interested-paper-talk",
+      "summary": "The top stories and transfer rumours from Saturday's newspapers...",
+      "published": "2027-01-01T22:15:00+00:00",
+      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
+    },
+    {
+      "source": "sky",
+      "title": "Leeds dominate Everton as Calvert-Lewin haunts former side",
+      "link": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
+      "summary": "FREE TO WATCH: Highlights from the Premier League match between Leeds and Everton.",
+      "published": "2027-01-01T22:04:00+00:00",
+      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-premier-league-everton_7445967.jpg?20270101220629"
+    },
+    {
+      "source": "sky",
+      "title": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
+      "link": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
+      "summary": "Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order.",
+      "published": "2027-01-01T22:00:00+00:00",
+      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-leeds-everton_7445961.jpg?20270101214811"
+    },
+    {
+      "source": "sky",
+      "title": "Villa latest: 'Roma in talks to sign Garnacho with loan set to be cut short'",
+      "link": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "summary": "",
+      "published": "2027-01-01T22:00:00+00:00",
+      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826"
+    },
+    {
+      "source": "sky",
+      "title": "'Oh Roberto!' - Cross STUNS Littler with clutch 137 to win opening set",
+      "link": "https://www.skysports.com/watch/video/13629230/world-darts-championship-rob-cross-stuns-luke-littler-with-clutch-137-out-to-win-opening-set",
+      "summary": "Rob Cross hit double tops twice as he won the opening set against Luke Littler thanks to an incredible 137 checkout.",
+      "published": "2027-01-01T21:07:00+00:00",
+      "image": "https://e2.365dm.com/27/01/1920x1080/skysports-darts-littler-cross_7445950.jpg?20270101211735"
+    },
+    {
+      "source": "sky",
+      "title": "Longstaff STUNNER doubles Leeds' lead over Everton",
+      "link": "https://www.skysports.com/watch/video/13629221/goal-s-longstaff-24-leeds-2-0-everton",
+      "summary": "Sean Longstaff's beauty doubles Leeds' advantage over Everton in the Premier League.",
+      "published": "2027-01-01T20:33:00+00:00",
+      "image": "https://e2.365dm.com/27/01/1920x1080/skysports-premier-league-leeds_7445926.jpg?20270101203809"
+    },
+    {
+      "source": "sky",
+      "title": "'He enjoyed that!' - Humphries lands brilliant Big Fish vs Gilding",
+      "link": "https://www.skysports.com/watch/video/13629214/world-darts-championship-luke-humphries-lands-brilliant-big-fish-vs-andrew-gilding",
+      "summary": "A brilliant Big Fish finish from Luke Humphries saw him claim the first leg of the third set against Andrew Gilding.",
+      "published": "2027-01-01T19:56:00+00:00",
+      "image": "https://e0.365dm.com/27/01/1920x1080/skysports-darts-humphries-gilding_7445908.jpg?20270101201448"
+    },
+    {
+      "source": "sky",
+      "title": "Championship round-up: Leaders Boro crush Preston; WBA beat Stoke to go second",
+      "link": "https://www.skysports.com/football/burnley-vs-sheffield-united/live/560788",
+      "summary": "",
+      "published": "2027-01-01T19:50:00+00:00",
+      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-middlesbrough-fc_7445696.jpg?20270101160330"
     },
     {
       "source": "sky",
@@ -19,78 +115,6 @@
     },
     {
       "source": "sky",
-      "title": "Fifty-three seconds on the clock! Ayew fires Blades into early lead",
-      "link": "https://www.skysports.com/watch/video/13629169/jordan-ayew-fires-sheffield-utd-into-early-lead-over-burnley",
-      "summary": "One minute in, Jordan Ayew opens the scoring for Sheffield United over Burnley.",
-      "published": "2027-01-01T17:35:00+00:00",
-      "image": "https://e2.365dm.com/27/01/1920x1080/skysports-football-sheff-utd_7445782.jpg?20270101174111"
-    },
-    {
-      "source": "sky",
-      "title": "Norwich ease past Lincoln",
-      "link": "https://www.skysports.com/football/norwich-city-vs-lincoln-city/report/560792",
-      "summary": "Norwich stretched their unbeaten run in the Championship to an impressive 14 games as they cruised to a 3-0 win over Lincoln at Carrow Road.",
-      "published": "2027-01-01T17:00:00+00:00",
-      "image": "https://e0.365dm.com/27/01/1920x1080/skysports-andre-brooks-norwich-city_7445730.jpg?20270101165857"
-    },
-    {
-      "source": "sky",
-      "title": "Swansea see off Charlton",
-      "link": "https://www.skysports.com/football/swansea-city-vs-charlton-athletic/report/560794",
-      "summary": "Swansea City's patched-up side delivered the perfect New Year's gift to new boss Freyr Alexandersson with a first home win since he took over last month as they beat Charlton 3-1.",
-      "published": "2027-01-01T17:00:00+00:00",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-tom-iorpenda-swansea-city_7445734.jpg?20270101170124"
-    },
-    {
-      "source": "sky",
-      "title": "Birmingham turn it around to beat Portsmouth",
-      "link": "https://www.skysports.com/football/birmingham-city-vs-portsmouth/report/560786",
-      "summary": "Christoph Klarer grabbed an 80th-minute winner as Birmingham came from behind to beat Portsmouth 2-1 in the Sky Bet Championship.",
-      "published": "2027-01-01T17:00:00+00:00",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-christoph-klarer_7445748.jpg?20270101170835"
-    },
-    {
-      "source": "sky",
-      "title": "Manning double steers Southampton past Cardiff",
-      "link": "https://www.skysports.com/football/southampton-vs-cardiff-city/report/560793",
-      "summary": "Southampton started 2027 by returning to winning ways with a 2-1 victory over in-form Cardiff at St Mary's.",
-      "published": "2027-01-01T17:00:00+00:00",
-      "image": "https://e2.365dm.com/27/01/1920x1080/skysports-ryan-manning-southampton_7445701.jpg?20270101161154"
-    },
-    {
-      "source": "sky",
-      "title": "QPR net early to win at Watford",
-      "link": "https://www.skysports.com/football/watford-vs-queens-park-rangers/report/560795",
-      "summary": "Watford fans turned on their own players after Ilias Chair's fortuitous early goal handed QPR a deserved 1-0 win at Vicarage Road.",
-      "published": "2027-01-01T17:00:00+00:00",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-ilias-chair-qpr-queens-park-rangers_7445733.jpg?20270101170019"
-    },
-    {
-      "source": "sky",
-      "title": "Derby hold Blackburn in front of possible new owner Alalshikh",
-      "link": "https://www.skysports.com/football/derby-county-vs-blackburn-rovers/report/560789",
-      "summary": "Derby's prospective new owner Turki Alalshikh saw the home side hit back to earn a 1-1 draw with Blackburn in the Championship.",
-      "published": "2027-01-01T17:00:00+00:00",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-oscar-fraulo-yuri-ribeiro_7445738.jpg?20270101170306"
-    },
-    {
-      "source": "sky",
-      "title": "Bolton win at Wrexham",
-      "link": "https://www.skysports.com/football/wrexham-vs-bolton-wanderers/report/560797",
-      "summary": "Phil Parkinson's 1,000th match in management ended in a frustrating defeat to one of his former clubs as Wrexham went down 2-1 to Bolton.",
-      "published": "2027-01-01T17:00:00+00:00",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-wrexham-bolton_7445692.jpg?20270101160215"
-    },
-    {
-      "source": "sky",
-      "title": "Ramsey's Bristol City bow ruined by late West Ham winner",
-      "link": "https://www.skysports.com/football/bristol-city-vs-west-ham-united/report/560787",
-      "summary": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kante's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate.",
-      "published": "2027-01-01T17:00:00+00:00",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-taty-castellanos_7445670.jpg?20270101152139"
-    },
-    {
-      "source": "sky",
       "title": "Smith storms past Anderson to set up semi-final with Joyce",
       "link": "https://www.skysports.com/darts/news/12040/13629061/world-darts-championship-ross-smith-hammers-gary-anderson-as-ryan-joyce-defeats-alan-soutar-to-reach-semi-finals",
       "summary": "Ross Smith stormed into his maiden World Championship semi-final with a dominant win over two-time world champion Gary Anderson on New Year's Day.",
@@ -99,11 +123,11 @@
     },
     {
       "source": "sky",
-      "title": "Villa latest: Emery hopeful club can continue progression in 2027",
-      "link": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "summary": "",
-      "published": "2027-01-01T13:31:00+00:00",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826"
+      "title": "Teenager Knight scores four as Gloucester rout Bristol after snow delay",
+      "link": "https://www.skysports.com/rugby-union/gloucester-vs-bristol/report/113871",
+      "summary": "Gloucester wing Will Knight had a night to remember with four tries as his side convincingly won a West Country derby against Bristol in front of a sold-out crowd at Kingsholm.",
+      "published": "2027-01-01T15:35:00+00:00",
+      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-will-knight-gloucester_7445975.jpg?20270101221740"
     },
     {
       "source": "bbc",
@@ -112,22 +136,6 @@
       "summary": "Clinton Morrison believes there is a good chance Vinicius Junior will join Arsenal on loan in the January transfe window.",
       "published": "2027-01-01T12:02:47+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/616a/live/06027df0-05db-11f2-83aa-1be806eb3ef7.png"
-    },
-    {
-      "source": "sky",
-      "title": "Donovan doubles Sheffield United lead at Burnley LIVE!",
-      "link": "https://www.skysports.com/football/burnley-vs-sheffield-united/live/560788",
-      "summary": "",
-      "published": "2027-01-01T12:00:00+00:00",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-romelle-donovan-sheffield-united_7445800.jpg?20270101174727"
-    },
-    {
-      "source": "sky",
-      "title": "World Darts Championship: Get ready for a 'show' between Littler and Cross",
-      "link": "https://www.skysports.com/darts/live-blog/12040/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace",
-      "summary": "",
-      "published": "2027-01-01T12:00:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-luke-littler-rob-cross_7444871.jpg?20261230235713"
     },
     {
       "source": "sky",
@@ -152,14 +160,6 @@
       "summary": "The Cincinnati Bengals clinched the AFC North title on New Year's Eve with a thrilling 37-30 overtime victory over the Baltimore Ravens, in which Ja'Marr Chase claimed three of Joe Burrow's four touchdown passes.",
       "published": "2027-01-01T07:12:00+00:00",
       "image": "https://e1.365dm.com/27/01/1920x1080/skysports-jamarr-chase-cincinnati-bengals_7445513.jpg?20270101074750"
-    },
-    {
-      "source": "sky",
-      "title": "When are F1 teams launching 2027 cars and liveries?",
-      "link": "https://www.skysports.com/f1/news/12040/13625328/f1-2027-car-and-livery-launch-dates-and-schedule-for-new-formula-1-season-including-f1-the-show-in-milan",
-      "summary": "Keep up with all the latest confirmed dates for Formula 1 pre-season when teams will reveal their new cars and liveries for the 2027 campaign.",
-      "published": "2027-01-01T07:00:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-car-launch-audi_7436611.jpg?20261218152447"
     },
     {
       "source": "guardian",
