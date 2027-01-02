@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2027-01-01T23:08:42.980650+00:00",
+  "lastUpdated": "2027-01-02T04:32:35.735110+00:00",
   "articles": [
+    {
+      "source": "bbc",
+      "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+      "published": "2027-01-01T23:17:56+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg"
+    },
+    {
+      "source": "sky",
+      "title": "Littler reveals doubts over Premier League Darts participation",
+      "link": "https://www.skysports.com/darts/news/12040/13629252/luke-littler-reveals-doubts-over-premier-league-darts-2027-participation-after-reaching-world-championship-semi-finals",
+      "summary": "Luke Littler has admitted he is considering joining Gerwyn Price in pulling out of competing in the Premier League next season.",
+      "published": "2027-01-01T23:11:00+00:00",
+      "image": "https://e0.365dm.com/26/05/1920x1080/skysports-luke-littler-darts_7260734.jpg?20260929122412"
+    },
     {
       "source": "sky",
       "title": "Why Littler vs Humphries semi-final will be 'absolute belter'",
@@ -8,6 +24,14 @@
       "summary": "",
       "published": "2027-01-01T23:01:00+00:00",
       "image": "https://e0.365dm.com/26/09/1920x1080/skysports-luke-littler-luke-humphries_7354383.jpg?20260917102401"
+    },
+    {
+      "source": "sky",
+      "title": "Littler vs Humphries: Who has dominated in past 'battles of the Lukes'?",
+      "link": "https://www.skysports.com/darts/news/12040/13448555/luke-litter-vs-luke-humphries-head-to-head-record-past-darts-matches-in-tv-finals-and-who-has-the-edge-in-darts-battle-for-world-no-1",
+      "summary": "Luke Littler and Luke Humphries will do battle once again at the World Darts Championship, with their semi-final clash the latest chapter in a growing rivalry between two of the sport&#8217;s biggest talents.",
+      "published": "2027-01-01T23:00:00+00:00",
+      "image": "https://e0.365dm.com/25/07/1920x1080/skysports-luke-littler-luke-humphries_6976021.jpg?20250920142217"
     },
     {
       "source": "sky",
@@ -91,14 +115,6 @@
     },
     {
       "source": "sky",
-      "title": "'He enjoyed that!' - Humphries lands brilliant Big Fish vs Gilding",
-      "link": "https://www.skysports.com/watch/video/13629214/world-darts-championship-luke-humphries-lands-brilliant-big-fish-vs-andrew-gilding",
-      "summary": "A brilliant Big Fish finish from Luke Humphries saw him claim the first leg of the third set against Andrew Gilding.",
-      "published": "2027-01-01T19:56:00+00:00",
-      "image": "https://e0.365dm.com/27/01/1920x1080/skysports-darts-humphries-gilding_7445908.jpg?20270101201448"
-    },
-    {
-      "source": "sky",
       "title": "Championship round-up: Leaders Boro crush Preston; WBA beat Stoke to go second",
       "link": "https://www.skysports.com/football/burnley-vs-sheffield-united/live/560788",
       "summary": "",
@@ -115,7 +131,7 @@
     },
     {
       "source": "sky",
-      "title": "Smith storms past Anderson to set up semi-final with Joyce",
+      "title": "Smith 'over the moon' to book debut World Championship semi-final",
       "link": "https://www.skysports.com/darts/news/12040/13629061/world-darts-championship-ross-smith-hammers-gary-anderson-as-ryan-joyce-defeats-alan-soutar-to-reach-semi-finals",
       "summary": "Ross Smith stormed into his maiden World Championship semi-final with a dominant win over two-time world champion Gary Anderson on New Year's Day.",
       "published": "2027-01-01T16:00:00+00:00",
@@ -152,14 +168,6 @@
       "summary": "England will play three home fixtures against Ireland, France and Italy at the Allianz Stadium later this year as part of their preparations for the 2027 Men's Rugby World Cup in Australia.",
       "published": "2027-01-01T10:50:00+00:00",
       "image": "https://e0.365dm.com/27/01/1920x1080/skysports-maro-itoje-england_7445571.jpg?20270101155347"
-    },
-    {
-      "source": "sky",
-      "title": "Bengals clinch AFC North title as Chase dominates the Ravens",
-      "link": "https://www.skysports.com/nfl/news/12040/13629032/nfl-cincinnati-bengals-win-afc-north-as-jamarr-chase-and-joe-burrow-star-in-overtime-win-over-baltimore-ravens",
-      "summary": "The Cincinnati Bengals clinched the AFC North title on New Year's Eve with a thrilling 37-30 overtime victory over the Baltimore Ravens, in which Ja'Marr Chase claimed three of Joe Burrow's four touchdown passes.",
-      "published": "2027-01-01T07:12:00+00:00",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-jamarr-chase-cincinnati-bengals_7445513.jpg?20270101074750"
     },
     {
       "source": "guardian",
@@ -480,14 +488,6 @@
       "summary": "Walcott: Arsenal wrong to let Martinelli go",
       "published": "2026-12-21T21:27:01+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7ad/live/2bf0b8f0-fd85-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "source": "bbc",
-      "title": "Arteta warned his players about holding Maguire",
-      "link": "https://www.bbc.co.uk/sport/football/videos/ck4gglxw097lo?at_medium=RSS&at_campaign=rss",
-      "summary": "Mikel Arteta warned his Arsenal players about holding Harry Maguire prior to their 3-2 Premier League victory against Manchester United.",
-      "published": "2026-12-21T17:53:14+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70b7/live/2da3f360-fd26-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
       "source": "guardian",
