@@ -1,21 +1,165 @@
 {
-  "lastUpdated": "2027-01-02T11:54:21.479408+00:00",
+  "lastUpdated": "2027-01-02T17:48:38.958039+00:00",
   "articles": [
     {
       "source": "sky",
-      "title": "Man Utd latest: Pochettino without 10 first-team players for Brighton game",
+      "title": "4-4! Frank's Palace salvage LATE point at Brentford in thriller",
+      "link": "https://www.skysports.com/watch/video/13629464/brentford-4-4-crystal-palace-premier-league-highlights",
+      "summary": "Highlights from the Premier League match between Brentford and Crystal Palace.",
+      "published": "2027-01-02T17:32:00+00:00",
+      "image": "https://e2.365dm.com/27/01/1920x1080/skysports-premier-league-liverpool_7446464.jpg?20270102172603"
+    },
+    {
+      "source": "sky",
+      "title": "Liverpool complete late comeback to secure victory over Coventry",
+      "link": "https://www.skysports.com/watch/video/13629453/liverpool-2-1-coventry-city-premier-league-highlights",
+      "summary": "Highlights from the Premier League match between Liverpool and Coventry.",
+      "published": "2027-01-02T17:24:00+00:00",
+      "image": "https://e1.365dm.com/27/01/1920x1080/sky-sports-premier-league-liverpool_7446465.jpg?20270102172643"
+    },
+    {
+      "source": "sky",
+      "title": "Odegaard scores brace to beat Ipswich and put Arsenal seven clear",
+      "link": "https://www.skysports.com/watch/video/13629444/arsenal-2-0-ipswich-town-premier-league-highlights",
+      "summary": "FREE TO WATCH: Highlights from Arsenal&#8217;s match against Ipswich Town in the Premier League.",
+      "published": "2027-01-02T17:19:00+00:00",
+      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-arsenal-ipswich_7446462.jpg?20270102172441"
+    },
+    {
+      "source": "sky",
+      "title": "Ten-man Forest beat Fulham to raise pressure on Arbeloa",
+      "link": "https://www.skysports.com/watch/video/13629442/nottingham-forest-1-0-fulham-premier-league-highlights",
+      "summary": "FREE TO WATCH: Highlights from Nottingham Forest&#8217;s match against Fulham in the Premier League.",
+      "published": "2027-01-02T17:18:00+00:00",
+      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-nottingham-forest_7446470.jpg?20270102172954"
+    },
+    {
+      "source": "guardian",
+      "title": "Ødegaard double extends Arsenal lead with win over Ipswich as Benítez watches on",
+      "link": "https://www.theguardian.com/football/2027/jan/02/arsenal-ipswich-premier-league-match-report",
+      "summary": "Arsenal 2-0 Ipswich (Ødegaard 54 83)Midfielder’s second goal was direct from a cornerArsenal might be seven points clear of Brighton at the top of the Premier League but not everything is rosy in Mikel Arteta’s garden. After being booed off at half-time following a lacklustre first-half performance against the Premier League’s bottom side – which saw them record only nine touches in the Ipswich ar",
+      "published": "2027-01-02T17:06:46+00:00",
+      "image": "https://i.guim.co.uk/img/media/5058b1811d24f8afdeebf85f73af5fa175de6a79/222_72_2380_1904/master/2380.jpg?width=140&quality=85&auto=format&fit=max&s=259ae2fbf3a96c2ee3d2fcfd086896d8"
+    },
+    {
+      "source": "sky",
+      "title": "Will England's Cape crusaders 'tough it out' in Test series decider?",
+      "link": "https://www.skysports.com/cricket/news/12040/13629313/will-england-be-able-to-tough-it-out-in-deciding-third-test-vs-south-africa-in-cape-town-and-which-harry-brook-will-turn-up",
+      "summary": "After going from inflicting a thrashing to suffering one, England now face a series decider against South Africa in Cape Town.",
+      "published": "2027-01-02T17:00:00+00:00",
+      "image": "https://e2.365dm.com/27/01/1920x1080/skysports-harry-brook-england-test-cricket_7446237.jpg?20270102130015"
+    },
+    {
+      "source": "sky",
+      "title": "Odegaard leads Arsenal to win over Ipswich as Benitez watches on",
+      "link": "https://www.skysports.com/football/arsenal-vs-ipswich-town/report/559624",
+      "summary": "Arsenal moved seven points clear at the top of the Premier League as Martin Odegaard's second-half double secured a 2-0 win over Ipswich in front of their incoming manager Rafael Benitez.",
+      "published": "2027-01-02T17:00:00+00:00",
+      "image": "https://e2.365dm.com/27/01/1920x1080/skysports-martin-odegaard-arsenal_7446362.jpg?20270102161842"
+    },
+    {
+      "source": "sky",
+      "title": "Palace score 99th-min equaliser in eight-goal thriller at Brentford",
+      "link": "https://www.skysports.com/football/brentford-vs-crystal-palace/report/559626",
+      "summary": "Axel Disasi scored in the ninth minute of added time as Crystal Palace earned a remarkable point in a 4-4 draw at Brentford.",
+      "published": "2027-01-02T17:00:00+00:00",
+      "image": "https://e2.365dm.com/27/01/1920x1080/skysports-axel-disasi-crystal-palace_7446489.jpg?20270102174436"
+    },
+    {
+      "source": "sky",
+      "title": "Liverpool come from behind to beat Coventry in stoppage time",
+      "link": "https://www.skysports.com/football/liverpool-vs-coventry-city/report/559630",
+      "summary": "Liverpool completed a stunning second-half turnaround to beat Coventry City 2-1 at Anfield after falling behind to a goalkeeping howler from Alisson.",
+      "published": "2027-01-02T17:00:00+00:00",
+      "image": "https://e2.365dm.com/27/01/1920x1080/skysports-alexis-mac-allister_7446407.jpg?20270102165817"
+    },
+    {
+      "source": "sky",
+      "title": "Forest heap misery on Fulham despite Delap red card",
+      "link": "https://www.skysports.com/football/nottingham-forest-vs-fulham/report/559632",
+      "summary": "Nottingham Forest beat Fulham 1-0 through Neco Williams&#8217; goal and even Liam Delap&#8217;s red card offered no reprieve for the beleaguered Alvaro Arbeloa.",
+      "published": "2027-01-02T17:00:00+00:00",
+      "image": "https://e2.365dm.com/27/01/1920x1080/skysports-neco-williams-nottingham-forest_7446378.jpg?20270102163748"
+    },
+    {
+      "source": "sky",
+      "title": "Ajayi's bullet header beats toothless Sunderland to move Hull ninth",
+      "link": "https://www.skysports.com/football/sunderland-vs-hull-city/report/559633",
+      "summary": "Toothless Sunderland were booed off as Semi Ajayi's bullet header gave Hull a 1-0 win at the Stadium of Light to move them up to ninth.",
+      "published": "2027-01-02T17:00:00+00:00",
+      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-semi-ajayi-hull-city_7446361.jpg?20270102161432"
+    },
+    {
+      "source": "sky",
+      "title": "Bournemouth vs Aston Villa LIVE!",
+      "link": "https://www.skysports.com/football/bournemouth-vs-aston-villa/live/559625",
+      "summary": "",
+      "published": "2027-01-02T16:00:00+00:00",
+      "image": "https://e2.365dm.com/27/01/1920x1080/skysports-boubacar-kamara-alex-scott_7446480.jpg?20270102173826"
+    },
+    {
+      "source": "sky",
+      "title": "Agyei snatches Dundee United a point in dramatic Dens Park derby",
+      "link": "https://www.skysports.com/football/dundee-vs-dundee-united/report/558459",
+      "summary": "A last-gasp header from Emmanuel Agyei snatched Dundee United a point in a dramatic 2-2 draw with Dundee at Dens Park.",
+      "published": "2027-01-02T15:45:00+00:00",
+      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-emmanuel-agyei-dundee-united_7446352.jpg?20270102154757"
+    },
+    {
+      "source": "sky",
+      "title": "Saracens prove too strong as Bath's poor form continues",
+      "link": "https://www.skysports.com/rugby-union/saracens-vs-bath/report/113872",
+      "summary": "Saracens bounced back from their defeat at Exeter to outgun Bath in a 40-31 victory at StoneX Stadium that lifted them to second in the Gallagher Prem.",
+      "published": "2027-01-02T15:07:00+00:00",
+      "image": "https://e0.365dm.com/27/01/1920x1080/skysports-elliot-daly-saracens_7446441.jpg?20270102171140"
+    },
+    {
+      "source": "sky",
+      "title": "Man Utd latest: Poch stresses need for quality buys after Brighton loss",
       "link": "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "summary": "",
-      "published": "2027-01-02T11:30:00+00:00",
+      "published": "2027-01-02T15:00:00+00:00",
       "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
     },
     {
       "source": "sky",
-      "title": "'What? Is this a joke?!' - O'Hara's HILARIOUS live reaction to Benitez's appointment",
-      "link": "https://www.skysports.com/watch/video/13629329/rafael-benitez-jamie-ohara-left-stunned-at-ipswich-announcement-of-new-manager",
-      "summary": "The moment Jamie O'Hara, Alan Pardew and Clinton Morrison found out that former Liverpool and Everton boss Rafa Benitez had been appointed the new Ipswich manager.",
-      "published": "2027-01-02T11:15:00+00:00",
-      "image": "https://e0.365dm.com/27/01/1920x1080/skysports-jamie-ohara_7446202.jpg?20270102112929"
+      "title": "Brighton win thriller with Man Utd to go second",
+      "link": "https://www.skysports.com/football/brighton-and-hove-albion-vs-manchester-united/report/559627",
+      "summary": "Brighton won a 4-2 thriller with Man Utd to go second in the Premier League table and stall their visitors' recent revival under Mauricio Pochettino.",
+      "published": "2027-01-02T14:15:00+00:00",
+      "image": "https://e0.365dm.com/27/01/1920x1080/skysports-diego-gomez-brighton_7446279.jpg?20270102140237"
+    },
+    {
+      "source": "sky",
+      "title": "'It's a real shock' - Merse 'flabbergasted' by Benitez's Ipswich appointment",
+      "link": "https://www.skysports.com/football/news/12040/13629344/rafael-benitez-ipswichs-appointment-of-spaniard-leaves-paul-merson-flabbergasted-in-real-shock",
+      "summary": "Paul Merson was left &#8220;flabbergasted&#8221; by Ipswich&#8217;s shock appointment of Rafael Benitez as their new manager.",
+      "published": "2027-01-02T13:45:00+00:00",
+      "image": "https://e2.365dm.com/27/01/1920x1080/skysports-merson-says-rafa-benitez_7446248.jpg?20270102133751"
+    },
+    {
+      "source": "sky",
+      "title": "Brentford 4-4 Crystal Palace highlights",
+      "link": "https://www.skysports.com/football/brentford-vs-crystal-palace/live/559626",
+      "summary": "",
+      "published": "2027-01-02T13:30:00+00:00",
+      "image": "https://e0.365dm.com/27/01/1920x1080/skysports-axel-disasi-crystal-palace_7446416.jpg?20270102170421"
+    },
+    {
+      "source": "sky",
+      "title": "Root quiet on No 3 spot - and says Brook not 'scared' of high pace",
+      "link": "https://www.skysports.com/cricket/news/12040/13629314/england-captain-joe-root-quiet-on-potential-move-to-no-3-for-test-series-decider-vs-south-africa-says-harry-brook-not-scared-of-pace-bowling",
+      "summary": "Joe Root declined to reveal who will bat at No 3 for England in the series-deciding third Test against South Africa in Cape Town, where spinner Liam Patterson-White is poised for a debut.",
+      "published": "2027-01-02T13:30:00+00:00",
+      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-joe-root-england-test-cricket_7446139.jpg?20270102102243"
+    },
+    {
+      "source": "sky",
+      "title": "Sutton: First time in recent memory I feel Rangers will beat Celtic",
+      "link": "https://www.skysports.com/football/news/12040/13629324/rangers-vs-celtic-chris-sutton-and-kris-boyd-preview-sundays-old-firm-clash-at-ibrox-live-on-sky-sports",
+      "summary": "Sky Sports&#8217; Chris Sutton admits it is the first time in recent years that he believes Rangers will beat Celtic &#8211; and feels striker Camilo Duran would be the only Hoops player to make it into a combined XI.",
+      "published": "2027-01-02T12:00:00+00:00",
+      "image": "https://e2.365dm.com/26/09/1920x1080/skysports-mcinnes-oneill-celtic_7354497.jpg?20260917120053"
     },
     {
       "source": "sky",
@@ -26,14 +170,6 @@
       "image": "https://e2.365dm.com/26/07/1920x1080/skysports-benitez-rafa_7292889.jpg?20260708122345"
     },
     {
-      "source": "sky",
-      "title": "Martinez and Dalot return to Man Utd XI at Brighton LIVE!",
-      "link": "https://www.skysports.com/football/brighton-and-hove-albion-vs-manchester-united/live/559627",
-      "summary": "",
-      "published": "2027-01-02T11:00:00+00:00",
-      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-lisandro-martinez_7396066.jpg?20261103194141"
-    },
-    {
       "source": "bbc",
       "title": "Arteta reflects on a busy period of festive football",
       "link": "https://www.bbc.co.uk/sport/football/videos/ckedd2y9ndl5o?at_medium=RSS&at_campaign=rss",
@@ -42,132 +178,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55d4/live/526e2fb0-0606-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "source": "sky",
-      "title": "India urged to give Sooryavanshi, 15, Test debut against Australia",
-      "link": "https://www.skysports.com/cricket/news/12040/13629301/india-urged-to-give-vaibhav-sooryavanshi-15-test-debut-vs-australia-with-greg-chappell-saying-he-could-win-match-on-his-own",
-      "summary": "India should give 15-year-old batting star Vaibhav Sooryavanshi a Test debut in the five-match series at home to Australia, says former Baggy Greens captain Greg Chappell.",
-      "published": "2027-01-02T08:45:00+00:00",
-      "image": "https://e1.365dm.com/26/07/1920x1080/skysports-sooryavanshi-india_7289549.jpg?20260704170757"
-    },
-    {
-      "source": "sky",
-      "title": "'Shot of the tournament!' - Raducanu's brilliance gets Team GB on their feet!",
-      "link": "https://www.skysports.com/watch/video/13629294/united-cup-emma-raducanus-brilliant-shot-gets-team-gb-on-their-feet",
-      "summary": "Emma Raducanu produced a brilliant forehand winner during her win over Diane Parry at the United Cup in Sydney.",
-      "published": "2027-01-02T07:50:00+00:00",
-      "image": "https://e0.365dm.com/27/01/1920x1080/skysports-emma-raducanu_7446118.jpg?20270102080020"
-    },
-    {
-      "source": "sky",
-      "title": "Raducanu makes winning return as GB sweep France at United Cup",
-      "link": "https://www.skysports.com/tennis/news/12040/13629276/emma-raducanu-makes-winning-return-for-great-britain-at-united-cup-before-arthur-fery-earns-6-0-6-0-victory",
-      "summary": "An \"incredibly happy\" Emma Raducanu won her return match after nearly seven months out before Arthur Fery inflicted a 6-0 6-0 rout on his opponent in a flawless start for Great Britain at the United Cup.",
-      "published": "2027-01-02T07:15:00+00:00",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-emma-raducanu-united-cup-tennis-2027_7446083.jpg?20270102071323"
-    },
-    {
-      "source": "sky",
-      "title": "Littler eyes 'revenge' over Humphries in semi-final showdown",
-      "link": "https://www.skysports.com/darts/news/12040/13629114/luke-littler-eyes-revenge-over-luke-humphries-in-world-darts-championship-semi-final-showdown",
-      "summary": "Luke Littler wants \"revenge\" over Luke Humphries when the pair meet in Saturday's semi-finals at the World Darts Championship.",
-      "published": "2027-01-02T07:05:00+00:00",
-      "image": "https://e0.365dm.com/27/01/1920x1080/skysports-luke-littler-luke-humphries_7445999.jpg?20270101225403"
-    },
-    {
       "source": "bbc",
       "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
       "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
       "summary": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
       "published": "2027-01-01T23:17:56+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg"
-    },
-    {
-      "source": "sky",
-      "title": "Littler reveals doubts over Premier League Darts participation",
-      "link": "https://www.skysports.com/darts/news/12040/13629252/luke-littler-reveals-doubts-over-premier-league-darts-2027-participation-after-reaching-world-championship-semi-finals",
-      "summary": "Luke Littler is considering joining Gerwyn Price in pulling out of competing in this year's Premier League.",
-      "published": "2027-01-01T23:11:00+00:00",
-      "image": "https://e0.365dm.com/26/05/1920x1080/skysports-luke-littler-darts_7260734.jpg?20260929122412"
-    },
-    {
-      "source": "sky",
-      "title": "Why Littler vs Humphries semi-final will be 'absolute belter'",
-      "link": "https://www.skysports.com/darts/live-blog/12040/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace",
-      "summary": "",
-      "published": "2027-01-01T23:01:00+00:00",
-      "image": "https://e0.365dm.com/26/09/1920x1080/skysports-luke-littler-luke-humphries_7354383.jpg?20260917102401"
-    },
-    {
-      "source": "sky",
-      "title": "Arteta: Saka closing in on Arsenal return against Ipswich",
-      "link": "https://www.skysports.com/football/news/12040/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
-      "summary": "Arsenal forward Bukayo Saka could return from injury when the Gunners face Ipswich on Saturday, according to manager Mikel Arteta.",
-      "published": "2027-01-01T22:30:00+00:00",
-      "image": "https://e1.365dm.com/26/10/1920x1080/skysports-premier-league-arsenal_7380052.jpg?20261018171440"
-    },
-    {
-      "source": "sky",
-      "title": "Everton latest: O'Hara fears 'no encouraging signs' for Toffees",
-      "link": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "summary": "",
-      "published": "2027-01-01T22:20:00+00:00",
-      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259"
-    },
-    {
-      "source": "sky",
-      "title": "Calvert-Lewin: My family received death threats after Everton exit",
-      "link": "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
-      "summary": "Leeds striker Dominic Calvert-Lewin said his goal against former club Everton was about \"more than football\" after revealing the emotional toll of receiving death threats in the wake of his Toffees' exit.",
-      "published": "2027-01-01T22:17:00+00:00",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-calvert-lewin-everton_7445988.jpg?20270101223511"
-    },
-    {
-      "source": "sky",
-      "title": "Leeds dominate Everton as Calvert-Lewin haunts former side",
-      "link": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
-      "summary": "FREE TO WATCH: Highlights from the Premier League match between Leeds and Everton.",
-      "published": "2027-01-01T22:04:00+00:00",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-premier-league-everton_7445967.jpg?20270101220629"
-    },
-    {
-      "source": "sky",
-      "title": "Villa latest: Chelsea feel onus on Villa to sort Garnacho future amid Roma interest",
-      "link": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "summary": "",
-      "published": "2027-01-01T22:00:00+00:00",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826"
-    },
-    {
-      "source": "sky",
-      "title": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
-      "link": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
-      "summary": "Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order.",
-      "published": "2027-01-01T22:00:00+00:00",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-leeds-everton_7445961.jpg?20270101214811"
-    },
-    {
-      "source": "sky",
-      "title": "Longstaff STUNNER doubles Leeds' lead over Everton",
-      "link": "https://www.skysports.com/watch/video/13629221/goal-s-longstaff-24-leeds-2-0-everton",
-      "summary": "Sean Longstaff's beauty doubles Leeds' advantage over Everton in the Premier League.",
-      "published": "2027-01-01T20:33:00+00:00",
-      "image": "https://e2.365dm.com/27/01/1920x1080/skysports-premier-league-leeds_7445926.jpg?20270101203809"
-    },
-    {
-      "source": "sky",
-      "title": "Teenager Knight scores four as Gloucester rout Bristol after snow delay",
-      "link": "https://www.skysports.com/rugby-union/gloucester-vs-bristol/report/113871",
-      "summary": "Gloucester wing Will Knight had a night to remember with four tries as his side convincingly won a West Country derby against Bristol in front of a sold-out crowd at Kingsholm.",
-      "published": "2027-01-01T15:35:00+00:00",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-will-knight-gloucester_7445975.jpg?20270101221740"
-    },
-    {
-      "source": "sky",
-      "title": "Ipswich latest: 'An honour' - Benitez on his shock Town appointment",
-      "link": "https://www.skysports.com/football/live-blog/12040/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "summary": "",
-      "published": "2027-01-01T14:27:00+00:00",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-rafael-benitez-benitez_7446203.jpg?20270102114131"
     },
     {
       "source": "bbc",
@@ -474,14 +490,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6109/live/73aca990-fe45-11f1-a1c3-f32b9e31c188.jpg"
     },
     {
-      "source": "sky",
-      "title": "Test your knowledge with our new daily transfer quiz",
-      "link": "https://www.skysports.com/football/live-blog/12040/13626838/football-transfer-quiz-higher-or-lower-play-our-daily-game-and-guess-which-premier-league-player-cost-more",
-      "summary": "",
-      "published": "2026-12-22T15:01:00+00:00",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-quiz-football_7446125.jpg?20270102081710"
-    },
-    {
       "source": "bbc",
       "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
       "link": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss",
@@ -504,14 +512,6 @@
       "summary": "Champions have developed a habit of doing things the hard way – they must now rediscover their suffocating controlWhen Kai Havertz flashed an instinctive volley high into Manchester United’s net on Sunday, it was the prompt for the Arsenal support to exhale. There were 49 minutes on the Emirates Stadium clock and the home team had restored their two-goal cushion for 3-1. They had put the aggravati",
       "published": "2026-12-21T15:43:54+00:00",
       "image": "https://i.guim.co.uk/img/media/d55cee8a0bea2b4593647af1a719c870ba65ff8a/461_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=19c1d65b48f993e1c318244f6d9f4bed"
-    },
-    {
-      "source": "guardian",
-      "title": "Premier League: 10 talking points from the weekend’s action",
-      "link": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
-      "summary": "Manchester United make life difficult for Arsenal, Gianluigi Donnarumma has a mare and Brighton eye title tiltLatest table | Top scorers | Follow us over on TikTokManchester United will be bottom of the table on Christmas Day after another defeat, their ninth in the league, but the last 30 minutes at the Emirates Stadium suggested Mauricio Pochettino’s side may not be there for long. Yes, they nee",
-      "published": "2026-12-21T06:00:30+00:00",
-      "image": "https://i.guim.co.uk/img/media/a31c15ee796309acba583f4394236a2240823e70/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e32115d6ce210a898da69ae652ad1a8f"
     }
   ]
 }
